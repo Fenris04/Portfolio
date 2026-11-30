@@ -1,9 +1,13 @@
 import { Component } from '@angular/core';
+import { Header } from '../../components/header/header';
+import { Hero } from '../../components/hero/hero';
 
 @Component({
-  imports: [],
-  selector: 'app-home',
-  styleUrl: './home.scss',
-  templateUrl: './home.html',
+    selector: 'app-home',
+    imports: [Header, Hero],
+    templateUrl: './home.html',
+    styleUrl: './home.scss'
 })
-export class Home {}
+export class Home {
+
+}
