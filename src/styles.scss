@@ -1,10 +1,39 @@
+/* Fonts */
+
+@font-face {
+    font-family: 'Fira Code';
+    src: url('/assets/fonts/fira-code/FiraCode-VariableFont_wght.ttf') format('truetype');
+    font-weight: 300 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Karla';
+    src: url('/assets/fonts/karla/Karla-VariableFont_wght.ttf') format('truetype');
+    font-weight: 200 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+/* Global Variables */
+
 :root {
     --color-background: #1c1c1c;
     --color-primary: #3dcfb6;
     --color-text: #ffffff;
     --color-gradient: #08463b;
+    --color-card: #20332f;
+
+    --font-primary: 'Karla', sans-serif;
+    --font-secondary: 'Fira Code', monospace;
+
     --max-width: 1440px;
 }
+
+
+/* Global Reset */
 
 * {
     margin: 0;
@@ -19,20 +48,79 @@ html {
 body {
     background-color: var(--color-background);
     color: var(--color-text);
-    font-family: sans-serif;
+    font-family: var(--font-primary);
+    min-height: 100vh;
 }
 
-button {
-    cursor: pointer;
-    font: inherit;
+
+/* Typography */
+
+h1 {
+    font-family: var(--font-primary);
 }
+
+h2,
+h3,
+h4 {
+    font-family: var(--font-secondary);
+}
+
+
+/* Links */
 
 a {
     color: inherit;
     text-decoration: none;
 }
 
+
+/* Buttons & Form Elements */
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+
+/* Images */
+
 img {
     max-width: 100%;
     display: block;
+}
+
+
+/* Global Layout */
+
+.content-wrapper {
+    width: 100%;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding-inline: 96px;
+}
+
+
+/* Responsive */
+
+@media (max-width: 1024px) {
+    .content-wrapper {
+        padding-inline: 48px;
+    }
+}
+
+@media (max-width: 768px) {
+    .content-wrapper {
+        padding-inline: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .content-wrapper {
+        padding-inline: 16px;
+    }
 }
