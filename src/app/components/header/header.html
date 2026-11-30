@@ -1,1 +1,64 @@
-<p>header works!</p>
+<header>
+    <div class="content-wrapper header-content">
+
+        <nav class="desktop-nav">
+            <button
+                class="language-switch"
+                (click)="toggleLanguage()"
+                [class.german]="currentLanguage === 'DE'"
+                aria-label="Change language">
+            </button>
+
+            <a href="#about-me">
+                {{ currentLanguage === 'EN' ? 'About me' : 'Über mich' }}
+            </a>
+
+            <a href="#skills">Skills</a>
+
+            <a href="#projects">
+                {{ currentLanguage === 'EN' ? 'Projects' : 'Projekte' }}
+            </a>
+        </nav>
+
+        <a href="#" class="logo" aria-label="Home">
+            <span>LOGO</span>
+        </a>
+
+        <button
+            class="menu-button"
+            (click)="toggleMenu()"
+            [class.active]="menuOpen"
+            [attr.aria-expanded]="menuOpen"
+            aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        @if (menuOpen) {
+            <nav class="mobile-nav">
+
+                <a href="#about-me" (click)="closeMenu()">
+                    {{ currentLanguage === 'EN' ? 'About me' : 'Über mich' }}
+                </a>
+
+                <a href="#skills" (click)="closeMenu()">
+                    Skills
+                </a>
+
+                <a href="#projects" (click)="closeMenu()">
+                    {{ currentLanguage === 'EN' ? 'Projects' : 'Projekte' }}
+                </a>
+
+                <button
+                    class="language-switch"
+                    (click)="toggleLanguage()"
+                    [class.german]="currentLanguage === 'DE'"
+                    aria-label="Change language">
+                </button>
+
+            </nav>
+        }
+
+    </div>
+</header>
