@@ -165,35 +165,58 @@
 /* Social Icons */
 
 .social-icon {
+    position: relative;
     width: 32px;
     height: 32px;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: contain;
+    display: block;
+    flex-shrink: 0;
+
+    &::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        transition: filter 125ms ease;
+    }
+
+    &::after {
+        content: '';
+        position: absolute;
+        right: -12px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background-color: var(--color-primary);
+        opacity: 0;
+        transition: opacity 125ms ease;
+    }
+
+    &:hover::before {
+        filter: brightness(0) invert(1);
+    }
+
+    &:hover::after {
+        opacity: 1;
+    }
 }
 
-.github-icon {
+.github-icon::before {
     background-image: url('/assets/icons/contact/GitHub.svg');
-
-    &:hover {
-        background-image: url('/assets/icons/contact/GitHub-hover.svg');
-    }
 }
 
-.linkedin-icon {
+.linkedin-icon::before {
     background-image: url('/assets/icons/contact/Linkedin.svg');
-
-    &:hover {
-        background-image: url('/assets/icons/contact/Linkedin-hover.svg');
-    }
 }
 
 .mail-icon {
     display: none;
-    background-image: url('/assets/icons/contact/mail.svg');
 
-    &:hover {
-        background-image: url('/assets/icons/contact/mail-hover.svg');
+    &::before {
+        background-image: url('/assets/icons/contact/mail.svg');
     }
 }
 
