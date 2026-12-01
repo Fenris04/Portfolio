@@ -1,1 +1,94 @@
-<p>projects works!</p>
+<section id="projects" class="projects">
+
+    <div class="content-wrapper projects-content">
+
+        <!-- Section Heading -->
+
+        <div class="projects-heading">
+
+            <span class="section-label">Portfolio</span>
+
+            <h2>Featured Projects</h2>
+
+            <p>
+                Explore a selection of my work here - Interact with
+                projects to see my skills in action.
+            </p>
+
+        </div>
+
+        <!-- Project List -->
+
+        <div class="projects-list">
+
+            @for (project of projects; track project.id) {
+
+                <button
+                    type="button"
+                    class="project-row"
+                    (mouseenter)="showPreview(project)"
+                    (mouseleave)="hidePreview()"
+                    (focus)="showPreview(project)"
+                    (blur)="hidePreview()"
+                    (click)="openProject(project)">
+
+                    <div class="project-name">
+
+                        <h3>{{ project.name }}</h3>
+
+                        <span class="project-arrow"
+                              aria-hidden="true">
+                            ↗
+                        </span>
+
+                    </div>
+
+                    <div class="project-technologies">
+
+                        @for (technology of project.technologies;
+                              track technology;
+                              let last = $last) {
+
+                            <span>{{ technology }}</span>
+
+                            @if (!last) {
+                                <span class="separator">|</span>
+                            }
+
+                        }
+
+                    </div>
+
+                    <!-- Project Preview -->
+
+                    @if (hoveredProject?.id === project.id) {
+
+                        <div class="project-preview">
+
+                            @if (project.image) {
+
+                                <img
+                                    [src]="project.image"
+                                    [alt]="project.name">
+
+                            } @else {
+
+                                <div class="preview-placeholder">
+                                    {{ project.name }}
+                                </div>
+
+                            }
+
+                        </div>
+
+                    }
+
+                </button>
+
+            }
+
+        </div>
+
+    </div>
+
+</section>

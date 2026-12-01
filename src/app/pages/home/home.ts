@@ -3,6 +3,7 @@ import { Header } from '../../components/header/header';
 import { Hero } from '../../components/hero/hero';
 import { AboutMe } from '../../components/about-me/about-me';
 import { SkillSet } from '../../components/skill-set/skill-set';
+import { Projects } from '../../components/projects/projects';
 
 @Component({
     selector: 'app-home',
@@ -10,7 +11,8 @@ import { SkillSet } from '../../components/skill-set/skill-set';
         Header,
         Hero,
         AboutMe,
-        SkillSet
+        SkillSet,
+        Projects
     ],
     templateUrl: './home.html',
     styleUrl: './home.scss'
