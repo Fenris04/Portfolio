@@ -1,1 +1,59 @@
-<p>about-me works!</p>
+<section id="about-me" class="about-me">
+
+    <div class="content-wrapper about-content">
+
+        <!-- Profile Image -->
+
+        <div class="image-wrapper">
+
+            @if (profileImage) {
+                <img
+                    class="profile-image"
+                    [src]="profileImage"
+                    alt="Portrait of the frontend developer">
+            } @else {
+                <div class="image-placeholder">
+                    <span>Profile image</span>
+                </div>
+            }
+
+        </div>
+
+        <!-- About Card -->
+
+        <div class="about-wrapper">
+
+            <span class="section-label">Who I Am</span>
+
+            <div class="about-card">
+
+                <h2>About me</h2>
+
+                <p class="introduction">
+                    {{ introduction }}
+                </p>
+
+                <div class="about-items">
+
+                    @for (item of aboutItems; track item.icon) {
+                        <div class="about-item">
+
+                            <img
+                                [src]="item.icon"
+                                alt=""
+                                aria-hidden="true">
+
+                            <p>{{ item.text }}</p>
+
+                        </div>
+                    }
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
