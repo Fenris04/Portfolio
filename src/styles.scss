@@ -124,3 +124,13 @@ img {
         padding-inline: 16px;
     }
 }
+
+/* Overlay Scroll Lock */
+
+body.overlay-open {
+    overflow: hidden;
+}
+
+html {
+    scrollbar-gutter: stable;
+}

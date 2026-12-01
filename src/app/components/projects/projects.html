@@ -92,3 +92,13 @@
     </div>
 
 </section>
+
+@if (selectedProject) {
+
+    <app-project-overlay
+        [project]="selectedProject"
+        (close)="closeProject()"
+        (next)="nextProject()">
+    </app-project-overlay>
+
+}

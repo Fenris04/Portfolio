@@ -1,1 +1,129 @@
-<p>project-overlay works!</p>
+<div class="overlay-backdrop" (click)="closeOverlay()">
+
+    <section
+        class="project-overlay"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="overlay-title"
+        (click)="$event.stopPropagation()">
+
+        <!-- Close Button -->
+
+        <button
+            type="button"
+            class="close-button"
+            aria-label="Close project"
+            (click)="closeOverlay()">
+        </button>
+
+        <!-- Project Information -->
+
+        <div class="project-information">
+
+            <span class="project-number">
+                {{ projectNumber }}
+            </span>
+
+            <h2 id="overlay-title">
+                {{ project().name }}
+            </h2>
+
+            <h3>What is this project about?</h3>
+
+            <p class="project-description">
+                {{ project().description }}
+            </p>
+
+            <!-- Technologies -->
+
+            <div class="technologies">
+
+                @for (technology of project().technologies;
+                      track technology) {
+
+                    <div class="technology">
+
+                        @if (getTechnologyIcon(technology)) {
+                            <img
+                                [src]="'assets/icons/overlay/' +
+                                getTechnologyIcon(technology)"
+                                alt="">
+                        }
+
+                        <span>{{ technology }}</span>
+
+                    </div>
+
+                }
+
+            </div>
+
+            <!-- Project Links -->
+
+            <div class="project-buttons">
+
+                <a
+                    class="project-button"
+                    [attr.href]="project().githubUrl || null"
+                    [attr.aria-disabled]="!project().githubUrl"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    GitHub
+                    <span aria-hidden="true">↗</span>
+
+                </a>
+
+                <a
+                    class="project-button"
+                    [attr.href]="project().liveUrl || null"
+                    [attr.aria-disabled]="!project().liveUrl"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    Live Test
+                    <span aria-hidden="true">↗</span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Project Image -->
+
+        <div class="project-visual">
+
+            @if (project().image) {
+
+                <img
+                    class="project-image"
+                    [src]="project().image"
+                    [alt]="project().name">
+
+            } @else {
+
+                <div class="image-placeholder">
+                    <span>{{ project().name }}</span>
+                    <p>Project Screenshot</p>
+                </div>
+
+            }
+
+        </div>
+
+        <!-- Next Project -->
+
+        <button
+            type="button"
+            class="next-project"
+            (click)="nextProject()">
+
+            Next project
+            <span aria-hidden="true">→</span>
+
+        </button>
+
+    </section>
+
+</div>
