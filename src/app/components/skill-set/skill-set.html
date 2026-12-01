@@ -1,1 +1,65 @@
-<p>skill-set works!</p>
+<section id="skills" class="skill-set">
+  <div class="content-wrapper skill-content">
+    <!-- Skill Card -->
+
+    <div class="skill-wrapper">
+      <span class="section-label">Technologies</span>
+
+      <div class="skill-card">
+        <h2>Skill Set</h2>
+
+        <p>
+          I have gained experience in various frontend technologies and enjoy developing modern,
+          responsive web applications. I am always motivated to learn new technologies and improve
+          my skills.
+        </p>
+
+        <div class="additional-skills">
+          <h3>You need <span>another skill?</span></h3>
+
+          <p>Feel free to contact me. I look forward to expanding on my previous knowledge.</p>
+        </div>
+
+        <a href="#contact" class="contact-button">
+          <span>Let's Talk</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Skill Icons -->
+
+    <div class="skill-grid">
+      @for (skill of skills; track skill.name) {
+        <div class="skill-item">
+          <img [src]="'assets/icons/tech/' + skill.icon" alt="" />
+
+          <span>{{ skill.name }}</span>
+        </div>
+      }
+
+      <!-- Growth Mindset -->
+
+      <div class="skill-item growth-mindset" tabindex="0">
+        <img src="assets/icons/tech/GrowthMindset.svg" alt="" />
+
+        <span>Growth mindset</span>
+
+        <div class="growth-tooltip">
+          <p>I have a special interest in learning</p>
+
+          <div class="learning-skills">
+            <div>
+              <img src="assets/icons/tech/React.svg" alt="" />
+              <span>React</span>
+            </div>
+
+            <div>
+              <img src="assets/icons/tech/Vue.js.svg" alt="" />
+              <span>Vue.js</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
