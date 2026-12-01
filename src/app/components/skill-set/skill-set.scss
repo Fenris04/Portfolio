@@ -188,14 +188,14 @@
 
 .growth-tooltip {
     position: absolute;
-    bottom: calc(100% + 16px);
+    bottom: calc(100% + 8px);
     left: 50%;
     z-index: 5;
-    width: 200px;
-    padding: 16px;
+    width: 188px;
+    padding: 8px 12px;
     border-radius: 16px;
     background-color: var(--color-text);
-    color: var(--color-background);
+    color: var(--color-primary);
     opacity: 0;
     visibility: hidden;
     transform: translate(-50%, 8px);
@@ -206,31 +206,62 @@
     &::after {
         content: '';
         position: absolute;
-        bottom: -8px;
+        bottom: -14px;
         left: 50%;
-        width: 16px;
-        height: 16px;
-        background-color: var(--color-text);
-        transform: translateX(-50%) rotate(45deg);
+        transform: translateX(-50%);
+        border-left: 12px solid transparent;
+        border-right: 12px solid transparent;
+        border-top: 15px solid var(--color-text);
     }
 
     p {
+        font-family: var(--font-primary);
         font-size: 16px;
-        color: #08463b;
+        font-weight: 400;
+        line-height: 1.2;
+        color: var(--color-primary);
     }
 }
+
+
+/* Learning Skills */
 
 .learning-skills {
     display: flex;
     justify-content: center;
     gap: 16px;
-    margin-top: 16px;
+    margin-top: 8px;
+
+    div {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 4px;
+    }
+
+    img {
+        width: 32px;
+        height: 32px;
+        object-fit: contain;
+        transform: none;
+    }
 
     span {
-        font-size: 14px;
+        font-family: var(--font-primary);
+        font-size: 12px;
         font-weight: 700;
-        color: #08463b;
+        color: var(--color-primary);
     }
+}
+
+.growth-mindset:hover .learning-skills img {
+    transform: none;
+}
+
+.react-icon {
+    filter: brightness(0) saturate(100%)
+            invert(83%) sepia(48%) saturate(691%)
+            hue-rotate(155deg);
 }
 
 
