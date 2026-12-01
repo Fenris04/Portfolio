@@ -1,1 +1,86 @@
-<p>hero works!</p>
+<section class="hero">
+
+    <div class="content-wrapper hero-content">
+
+        <!-- Hero Text -->
+
+        <div class="hero-text">
+            <h2>Frontend Developer</h2>
+            <h1>{{ name }}</h1>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="hero-button">
+                    <span>Check my work</span>
+                </a>
+
+                <a href="#contact" class="hero-button">
+                    <span>Contact me</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Scroll Down -->
+
+        <div class="left-decoration">
+            <a href="#about-me"
+               class="scroll-down"
+               aria-label="Scroll to about me">
+            </a>
+
+            <div class="line"></div>
+        </div>
+
+        <!-- Social Links -->
+
+        <div class="right-decoration">
+
+            <a [href]="'mailto:' + email" class="email-link">
+                {{ email }}
+            </a>
+
+            <a [href]="'mailto:' + email"
+               class="social-icon mail-icon"
+               aria-label="Email">
+            </a>
+
+            <a [attr.href]="githubUrl || null"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="social-icon github-icon"
+               aria-label="GitHub">
+            </a>
+
+            <a [attr.href]="linkedinUrl || null"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="social-icon linkedin-icon"
+               aria-label="LinkedIn">
+            </a>
+
+            <div class="line"></div>
+
+        </div>
+
+    </div>
+
+    <!-- Marquee -->
+
+    <div class="marquee">
+        <div class="marquee-track">
+
+            @for (group of [1, 2]; track group) {
+                <div class="marquee-group"
+                     [attr.aria-hidden]="group === 2 ? 'true' : null">
+
+                    @for (item of marqueeItems; track item) {
+                        <span>{{ item }}</span>
+                        <span class="marquee-dot">•</span>
+                    }
+
+                </div>
+            }
+
+        </div>
+    </div>
+
+</section>

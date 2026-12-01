@@ -1,10 +1,18 @@
 .hero-wrapper {
     height: 100vh;
     position: relative;
+    display: flex;
+    flex-direction: column;
     overflow: hidden;
     background: linear-gradient(
         55deg,
-        #1c1c1c 40%,
-        #08463b 100%
+        var(--color-background) 40%,
+        var(--color-gradient) 100%
     );
+}
+
+app-hero {
+    flex: 1;
+    display: block;
+    min-height: 0;
 }
