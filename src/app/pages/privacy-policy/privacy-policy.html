@@ -1,1 +1,99 @@
-<p>privacy-policy works!</p>
+<div class="legal-page">
+  <app-header></app-header>
+
+  <main class="legal-content content-wrapper">
+    <!-- Back Button -->
+
+    <a routerLink="/" class="back-link">
+      <span aria-hidden="true">←</span>
+      Back to portfolio
+    </a>
+
+    <!-- Privacy Policy -->
+
+    <h1>Privacy Policy</h1>
+
+    <section>
+      <h2>1. General Information</h2>
+
+      <p>
+        This privacy policy provides information about the processing of personal data when visiting
+        this portfolio website.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Data Controller</h2>
+
+      <p>
+        {{ name }}<br />
+        {{ street }}<br />
+        {{ city }}<br />
+        {{ country }}
+      </p>
+
+      <p>
+        Email:
+        <a [href]="'mailto:' + email">
+          {{ email }}
+        </a>
+      </p>
+    </section>
+
+    <section>
+      <h2>3. Hosting</h2>
+
+      <p>
+        This website is intended to be hosted by netcup GmbH. Further information about hosting and
+        server log files will be provided here.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Contact Form</h2>
+
+      <p>
+        When using the contact form, your name, email address and message are processed to respond
+        to your inquiry.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Fonts</h2>
+
+      <p>
+        This website uses locally hosted fonts. The font files are loaded directly from the web
+        server.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. External Links</h2>
+
+      <p>
+        This website contains links to external websites, including GitHub, LinkedIn and live
+        demonstrations of portfolio projects.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Your Rights</h2>
+
+      <p>
+        Information about your rights regarding the processing of personal data will be provided
+        here.
+      </p>
+    </section>
+
+    <section>
+      <h2>8. Contact</h2>
+
+      <p>
+        If you have questions regarding data protection, you can contact me at
+        <a [href]="'mailto:' + email"> {{ email }}. </a>
+      </p>
+    </section>
+  </main>
+
+  <app-footer></app-footer>
+</div>

@@ -1,0 +1,140 @@
+/* Legal Page */
+
+:host {
+    display: block;
+}
+
+.legal-page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        var(--color-background) 65%,
+        var(--color-gradient) 100%
+    );
+}
+
+
+/* Legal Content */
+
+.legal-content {
+    flex: 1;
+    padding-block: 64px 96px;
+
+    h1 {
+        font-family: var(--font-secondary);
+        font-size: clamp(40px, 5vw, 64px);
+        font-weight: 700;
+        line-height: 1.2;
+        color: var(--color-primary);
+        margin-bottom: 48px;
+        overflow-wrap: anywhere;
+    }
+
+    section {
+        max-width: 1000px;
+        margin-bottom: 32px;
+    }
+
+    h2 {
+        font-family: var(--font-secondary);
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 1.4;
+        color: var(--color-primary);
+        margin-bottom: 16px;
+    }
+
+    p {
+        font-size: 18px;
+        line-height: 1.6;
+        overflow-wrap: anywhere;
+    }
+
+    a {
+        color: var(--color-primary);
+        transition: color 125ms ease;
+
+        &:hover {
+            color: var(--color-text);
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+    }
+}
+
+
+/* Back Link */
+
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 18px;
+    margin-bottom: 32px;
+
+    span {
+        font-size: 28px;
+        transition: transform 125ms ease;
+    }
+
+    &:hover span {
+        transform: translateX(-4px);
+    }
+}
+
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+    .legal-content {
+        padding-block: 48px 80px;
+    }
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .legal-content {
+        padding-block: 32px 64px;
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 32px;
+        }
+
+        h2 {
+            font-size: 22px;
+        }
+
+        p {
+            font-size: 16px;
+        }
+
+        section {
+            margin-bottom: 24px;
+        }
+    }
+}
+
+
+/* Small Mobile */
+
+@media (max-width: 480px) {
+    .legal-content {
+        h1 {
+            font-size: 36px;
+        }
+
+        h2 {
+            font-size: 20px;
+        }
+    }
+
+    .back-link {
+        font-size: 16px;
+        margin-bottom: 24px;
+    }
+}
