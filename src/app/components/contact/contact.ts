@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import {
     FormControl,
     FormGroup,
@@ -6,6 +6,7 @@ import {
     Validators
 } from '@angular/forms';
 import { RouterLink } from '@angular/router';
+import { HttpClient } from '@angular/common/http';
 
 @Component({
     selector: 'app-contact',
@@ -14,7 +15,11 @@ import { RouterLink } from '@angular/router';
     styleUrl: './contact.scss'
 })
 export class Contact {
+    private http = inject(HttpClient);
+
+    isSending = false;
     submitted = false;
+    submitError = false;
 
     contactForm = new FormGroup({
         name: new FormControl('', {
@@ -64,15 +69,53 @@ export class Contact {
 
     // Submit contact form
     onSubmit(): void {
-        if (this.contactForm.invalid) {
+        if (this.contactForm.invalid || this.isSending) {
             return;
         }
 
-        this.submitted = true;
+        this.isSending = true;
+        this.resetFeedback();
+
+        const formData = this.contactForm.getRawValue();
+
+        const mailData = {
+            name: formData.name.trim(),
+            email: formData.email.trim(),
+            message: formData.message.trim()
+        };
+
+        this.contactForm.disable();
+
+        this.http.post<{ success: boolean }>(
+            '/api/send-mail.php',
+            mailData
+        ).subscribe({
+            next: response => {
+                if (response.success) {
+                    this.submitted = true;
+                    this.contactForm.reset();
+                } else {
+                    this.submitError = true;
+                }
+
+                this.finishSending();
+            },
+            error: () => {
+                this.submitError = true;
+                this.finishSending();
+            }
+        });
+    }
+
+    // Finish mail request
+    finishSending(): void {
+        this.isSending = false;
+        this.contactForm.enable();
     }
 
     // Reset submit feedback
     resetFeedback(): void {
         this.submitted = false;
+        this.submitError = false;
     }
 }
