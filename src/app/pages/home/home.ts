@@ -5,6 +5,7 @@ import { AboutMe } from '../../components/about-me/about-me';
 import { SkillSet } from '../../components/skill-set/skill-set';
 import { Projects } from '../../components/projects/projects';
 import { Testimonials } from '../../components/testimonials/testimonials';
+import { Contact } from '../../components/contact/contact';
 
 @Component({
     selector: 'app-home',
@@ -14,7 +15,8 @@ import { Testimonials } from '../../components/testimonials/testimonials';
         AboutMe,
         SkillSet,
         Projects,
-        Testimonials
+        Testimonials,
+        Contact
     ],
     templateUrl: './home.html',
     styleUrl: './home.scss'

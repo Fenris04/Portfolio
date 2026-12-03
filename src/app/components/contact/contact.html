@@ -1,1 +1,204 @@
-<p>contact works!</p>
+<section class="contact" id="contact">
+
+    <div class="content-wrapper contact-content">
+
+        <!-- Contact Information -->
+
+        <div class="contact-information">
+
+            <span class="section-label">Contact me</span>
+
+            <h2>Let's work together</h2>
+
+            <h3>Got a problem to solve?</h3>
+
+            <p>
+                Contact me through this form. I am interested
+                in hearing from you, knowing your ideas and
+                contributing to your projects with my work.
+            </p>
+
+            <p>
+                Need a Frontend developer?
+                <strong>Let's talk!</strong>
+            </p>
+
+        </div>
+
+        <!-- Contact Form -->
+
+        <form
+            class="contact-form"
+            [formGroup]="contactForm"
+            (ngSubmit)="onSubmit()"
+            (input)="resetFeedback()"
+            novalidate>
+
+            <!-- Name -->
+
+            <div class="form-field">
+
+                <label for="contact-name">
+                    What's your name?
+                </label>
+
+                <input
+                    id="contact-name"
+                    type="text"
+                    formControlName="name"
+                    placeholder="Your name goes here"
+                    autocomplete="name"
+                    required
+                    [class.invalid]="isInvalid('name')"
+                    [attr.aria-invalid]="isInvalid('name')"
+                    aria-describedby="name-error">
+
+                <span
+                    id="name-error"
+                    class="error-message">
+
+                    @if (isInvalid('name')) {
+                        Oops! It seems your name is missing.
+                    }
+
+                </span>
+
+            </div>
+
+            <!-- Email -->
+
+            <div class="form-field">
+
+                <label for="contact-email">
+                    What's your email?
+                </label>
+
+                <input
+                    id="contact-email"
+                    type="email"
+                    formControlName="email"
+                    placeholder="youremail@email.com"
+                    autocomplete="email"
+                    required
+                    [class.invalid]="isInvalid('email')"
+                    [attr.aria-invalid]="isInvalid('email')"
+                    aria-describedby="email-error">
+
+                <span
+                    id="email-error"
+                    class="error-message">
+
+                    @if (isInvalid('email')) {
+                        {{ getEmailError() }}
+                    }
+
+                </span>
+
+            </div>
+
+            <!-- Message -->
+
+            <div class="form-field">
+
+                <label for="contact-message">
+                    How can I help you?
+                </label>
+
+                <textarea
+                    id="contact-message"
+                    formControlName="message"
+                    placeholder="Hello, I am interested in..."
+                    rows="3"
+                    required
+                    [class.invalid]="isInvalid('message')"
+                    [attr.aria-invalid]="isInvalid('message')"
+                    aria-describedby="message-error">
+                </textarea>
+
+                <span
+                    id="message-error"
+                    class="error-message">
+
+                    @if (isInvalid('message')) {
+                        What do you need to develop?
+                    }
+
+                </span>
+
+            </div>
+
+            <!-- Privacy Policy -->
+
+            <div class="privacy-field">
+
+                <div class="privacy-content">
+
+                    <label class="checkbox-wrapper">
+
+                        <input
+                            type="checkbox"
+                            formControlName="privacy"
+                            aria-labelledby="privacy-text"
+                            aria-describedby="privacy-error"
+                            required>
+
+                        <span class="custom-checkbox"></span>
+
+                    </label>
+
+                    <p id="privacy-text">
+                        I've read the
+                        <a routerLink="/privacy-policy">
+                            privacy policy
+                        </a>
+                        and agree to the processing of my data
+                        as outlined.
+                    </p>
+
+                </div>
+
+                <span
+                    id="privacy-error"
+                    class="error-message">
+
+                    @if (
+                        contactForm.controls.privacy.touched &&
+                        contactForm.controls.privacy.invalid
+                    ) {
+                        Please accept the privacy policy.
+                    }
+
+                </span>
+
+            </div>
+
+            <!-- Submit Button -->
+
+            <div class="submit-wrapper">
+
+                <button
+                    type="submit"
+                    class="submit-button"
+                    [disabled]="contactForm.invalid">
+
+                    Say Hello ;)
+
+                </button>
+
+                <div class="form-feedback" aria-live="polite">
+
+                    @if (submitted) {
+                        <p class="success-message">
+                            Form validation successful.
+                        </p>
+                    }
+
+                </div>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</section>
