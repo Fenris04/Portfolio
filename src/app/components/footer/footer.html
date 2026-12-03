@@ -1,1 +1,51 @@
-<p>footer works!</p>
+<footer class="footer">
+  <div class="content-wrapper footer-content">
+    <!-- Footer Information -->
+
+    <div class="footer-information">
+      <a class="footer-logo" href="#" aria-label="Back to top"> LOGO </a>
+
+      <div class="footer-details">
+        <p>Frontend Developer</p>
+        <p>{{ location }}</p>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+
+    <div class="copyright">
+      <p>
+        <span class="copyright-symbol">©</span>
+        {{ name }} {{ currentYear }}
+      </p>
+    </div>
+
+    <!-- Footer Links -->
+
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a
+        [attr.href]="githubUrl || null"
+        [attr.aria-disabled]="!githubUrl"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        GitHub
+      </a>
+
+      <a
+        [attr.href]="linkedinUrl || null"
+        [attr.aria-disabled]="!linkedinUrl"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        LinkedIn
+      </a>
+
+      <a [href]="'mailto:' + email"> Email </a>
+
+      <a routerLink="/legal-notice"> Legal Notice </a>
+
+      <a routerLink="/privacy-policy"> Privacy Policy </a>
+    </nav>
+  </div>
+</footer>
