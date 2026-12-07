@@ -16,5 +16,20 @@ export const EN = {
             'Based in Germany',
             'Open to work'
         ]
+    },
+
+    aboutMe: {
+        sectionLabel: 'Who I Am',
+        title: 'About me',
+        profileImage: 'Profile image',
+        profileImageAlt: 'Portrait of the frontend developer',
+
+        introduction: 'I am a passionate frontend developer who enjoys creating modern, responsive and user-friendly web applications.',
+
+        location: 'Based in Germany and open to remote work opportunities.',
+
+        cognition: 'I enjoy learning new technologies and continuously improving my programming skills.',
+
+        quality: 'I approach challenges with analytical thinking, creativity and persistence to find efficient solutions.'
     }
 };

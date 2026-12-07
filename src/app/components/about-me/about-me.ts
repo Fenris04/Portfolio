@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import { Component, inject, computed } from '@angular/core';
+import { Language } from '../../services/language';
 
 @Component({
     selector: 'app-about-me',
@@ -7,22 +8,33 @@ import { Component } from '@angular/core';
     styleUrl: './about-me.scss'
 })
 export class AboutMe {
+
+    /* Language */
+
+    private languageService = inject(Language);
+
+    translations = this.languageService.translations;
+
+
+    /* Profile Image */
+
     profileImage = '';
 
-    introduction = 'I am a passionate frontend developer who enjoys creating modern, responsive and user-friendly web applications.';
 
-    aboutItems = [
+    /* About Items */
+
+    aboutItems = computed(() => [
         {
             icon: 'assets/icons/about-me/location_on.svg',
-            text: 'Based in Germany and open to remote work opportunities.'
+            text: this.translations().aboutMe.location
         },
         {
             icon: 'assets/icons/about-me/cognition.svg',
-            text: 'I enjoy learning new technologies and continuously improving my programming skills.'
+            text: this.translations().aboutMe.cognition
         },
         {
             icon: 'assets/icons/about-me/quality.svg',
-            text: 'I approach challenges with analytical thinking, creativity and persistence to find efficient solutions.'
+            text: this.translations().aboutMe.quality
         }
-    ];
+    ]);
 }

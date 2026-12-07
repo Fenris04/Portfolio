@@ -10,32 +10,35 @@
                 <img
                     class="profile-image"
                     [src]="profileImage"
-                    alt="Portrait of the frontend developer">
+                    [alt]="translations().aboutMe.profileImageAlt">
             } @else {
                 <div class="image-placeholder">
-                    <span>Profile image</span>
+                    <span>{{ translations().aboutMe.profileImage }}</span>
                 </div>
             }
 
         </div>
 
+
         <!-- About Card -->
 
         <div class="about-wrapper">
 
-            <span class="section-label">Who I Am</span>
+            <span class="section-label">
+                {{ translations().aboutMe.sectionLabel }}
+            </span>
 
             <div class="about-card">
 
-                <h2>About me</h2>
+                <h2>{{ translations().aboutMe.title }}</h2>
 
                 <p class="introduction">
-                    {{ introduction }}
+                    {{ translations().aboutMe.introduction }}
                 </p>
 
                 <div class="about-items">
 
-                    @for (item of aboutItems; track item.icon) {
+                    @for (item of aboutItems(); track item.icon) {
                         <div class="about-item">
 
                             <img

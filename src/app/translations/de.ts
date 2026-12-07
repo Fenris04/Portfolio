@@ -16,5 +16,20 @@ export const DE = {
             'Ansässig in Deutschland',
             'Offen für Jobangebote'
         ]
+    },
+
+    aboutMe: {
+        sectionLabel: 'Wer ich bin',
+        title: 'Über mich',
+        profileImage: 'Profilbild',
+        profileImageAlt: 'Porträt des Frontend-Entwicklers',
+
+        introduction: 'Ich bin ein leidenschaftlicher Frontend-Entwickler, der gerne moderne, responsive und benutzerfreundliche Webanwendungen entwickelt.',
+
+        location: 'Ich lebe in Deutschland und bin offen für Remote-Arbeit.',
+
+        cognition: 'Ich lerne gerne neue Technologien und entwickle meine Programmierkenntnisse kontinuierlich weiter.',
+
+        quality: 'Ich begegne Herausforderungen mit analytischem Denken, Kreativität und Ausdauer, um effiziente Lösungen zu finden.'
     }
 };
