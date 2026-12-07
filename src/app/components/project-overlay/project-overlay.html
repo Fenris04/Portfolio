@@ -12,9 +12,10 @@
         <button
             type="button"
             class="close-button"
-            aria-label="Close project"
+            [attr.aria-label]="translations().projectOverlay.closeProject"
             (click)="closeOverlay()">
         </button>
+
 
         <!-- Project Information -->
 
@@ -28,11 +29,14 @@
                 {{ project().name }}
             </h2>
 
-            <h3>What is this project about?</h3>
+            <h3>
+                {{ translations().projectOverlay.aboutProject }}
+            </h3>
 
             <p class="project-description">
-                {{ project().description }}
+                {{ projectDescription() }}
             </p>
+
 
             <!-- Technologies -->
 
@@ -58,6 +62,7 @@
 
             </div>
 
+
             <!-- Project Links -->
 
             <div class="project-buttons">
@@ -81,7 +86,7 @@
                     target="_blank"
                     rel="noopener noreferrer">
 
-                    Live Test
+                    {{ translations().projectOverlay.liveTest }}
                     <span aria-hidden="true">↗</span>
 
                 </a>
@@ -89,6 +94,7 @@
             </div>
 
         </div>
+
 
         <!-- Project Image -->
 
@@ -105,12 +111,16 @@
 
                 <div class="image-placeholder">
                     <span>{{ project().name }}</span>
-                    <p>Project Screenshot</p>
+
+                    <p>
+                        {{ translations().projectOverlay.screenshot }}
+                    </p>
                 </div>
 
             }
 
         </div>
+
 
         <!-- Next Project -->
 
@@ -119,7 +129,7 @@
             class="next-project"
             (click)="nextProject()">
 
-            Next project
+            {{ translations().projectOverlay.nextProject }}
             <span aria-hidden="true">→</span>
 
         </button>

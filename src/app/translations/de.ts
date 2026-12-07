@@ -48,5 +48,28 @@ export const DE = {
 
         growthMindset: 'Lernbereitschaft',
         growthTooltip: 'Ich interessiere mich besonders dafür, Folgendes zu lernen'
+    },
+
+    projects: {
+        sectionLabel: 'Portfolio',
+        title: 'Ausgewählte Projekte',
+
+        introduction: 'Entdecke eine Auswahl meiner Arbeiten. Interagiere mit den Projekten, um meine Fähigkeiten in Aktion zu erleben.',
+
+        descriptions: {
+            join: 'Ein vom Kanban-System inspirierter Aufgabenmanager. Erstelle und organisiere Aufgaben per Drag-and-drop und weise ihnen Benutzer und Kategorien zu.',
+
+            sharkie: 'Ein Unterwasser-Abenteuerspiel auf Basis objektorientierter Programmierung. Hilf Sharkie dabei, den Ozean zu erkunden, Münzen und Giftflaschen zu sammeln und Gegner zu besiegen.',
+
+            pokedex: 'Eine interaktive Anwendung auf Basis der PokéAPI, die Informationen über verschiedene Pokémon anzeigt.'
+        }
+    },
+
+    projectOverlay: {
+        aboutProject: 'Worum geht es in diesem Projekt?',
+        closeProject: 'Projekt schließen',
+        liveTest: 'Live testen',
+        screenshot: 'Projekt-Screenshot',
+        nextProject: 'Nächstes Projekt'
     }
 };

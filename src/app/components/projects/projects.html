@@ -6,16 +6,18 @@
 
         <div class="projects-heading">
 
-            <span class="section-label">Portfolio</span>
+            <span class="section-label">
+                {{ translations().projects.sectionLabel }}
+            </span>
 
-            <h2>Featured Projects</h2>
+            <h2>{{ translations().projects.title }}</h2>
 
             <p>
-                Explore a selection of my work here - Interact with
-                projects to see my skills in action.
+                {{ translations().projects.introduction }}
             </p>
 
         </div>
+
 
         <!-- Project List -->
 
@@ -36,8 +38,9 @@
 
                         <h3>{{ project.name }}</h3>
 
-                        <span class="project-arrow"
-                              aria-hidden="true">
+                        <span
+                            class="project-arrow"
+                            aria-hidden="true">
                             ↗
                         </span>
 
@@ -58,6 +61,7 @@
                         }
 
                     </div>
+
 
                     <!-- Project Preview -->
 
@@ -92,6 +96,9 @@
     </div>
 
 </section>
+
+
+<!-- Project Overlay -->
 
 @if (selectedProject) {
 

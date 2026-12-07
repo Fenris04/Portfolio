@@ -1,5 +1,13 @@
-import { Component, input, output, HostListener } from '@angular/core';
+import {
+    Component,
+    input,
+    output,
+    HostListener,
+    inject,
+    computed
+} from '@angular/core';
 import { Project } from '../../models/project.model';
+import { Language } from '../../services/language';
 
 @Component({
     selector: 'app-project-overlay',
@@ -8,10 +16,32 @@ import { Project } from '../../models/project.model';
     styleUrl: './project-overlay.scss'
 })
 export class ProjectOverlay {
+
+    /* Language */
+
+    private languageService = inject(Language);
+
+    translations = this.languageService.translations;
+
+
+    /* Project */
+
     project = input.required<Project>();
 
     close = output<void>();
     next = output<void>();
+
+
+    /* Project Description */
+
+    projectDescription = computed(() => {
+        return this.translations().projects.descriptions[
+            this.project().translationKey
+        ];
+    });
+
+
+    /* Technology Icons */
 
     technologyIcons: Record<string, string> = {
         'Angular': 'Angular.svg',
@@ -22,27 +52,37 @@ export class ProjectOverlay {
         'Firebase': 'Firebase.svg'
     };
 
-    // Get project number
+
+    /* Get Project Number */
+
     get projectNumber(): string {
         return String(this.project().id).padStart(2, '0');
     }
 
-    // Get technology icon
+
+    /* Get Technology Icon */
+
     getTechnologyIcon(technology: string): string {
         return this.technologyIcons[technology] || '';
     }
 
-    // Close overlay
+
+    /* Close Overlay */
+
     closeOverlay(): void {
         this.close.emit();
     }
 
-    // Open next project
+
+    /* Open Next Project */
+
     nextProject(): void {
         this.next.emit();
     }
 
-    // Close with escape key
+
+    /* Close With Escape Key */
+
     @HostListener('document:keydown.escape')
     onEscape(): void {
         this.closeOverlay();

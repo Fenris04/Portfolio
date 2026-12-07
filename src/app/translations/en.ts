@@ -48,5 +48,28 @@ export const EN = {
 
         growthMindset: 'Growth mindset',
         growthTooltip: 'I have a special interest in learning'
+    },
+
+    projects: {
+        sectionLabel: 'Portfolio',
+        title: 'Featured Projects',
+
+        introduction: 'Explore a selection of my work here - Interact with projects to see my skills in action.',
+
+        descriptions: {
+            join: 'Task manager inspired by the Kanban system. Create and organize tasks using drag and drop functions, assign users and categories.',
+
+            sharkie: 'An underwater adventure game based on object-oriented programming. Help Sharkie explore the ocean, collect coins and poison bottles, and defeat enemies.',
+
+            pokedex: 'An interactive application based on the PokéAPI that displays information about different Pokémon.'
+        }
+    },
+
+    projectOverlay: {
+        aboutProject: 'What is this project about?',
+        closeProject: 'Close project',
+        liveTest: 'Live Test',
+        screenshot: 'Project Screenshot',
+        nextProject: 'Next project'
     }
 };

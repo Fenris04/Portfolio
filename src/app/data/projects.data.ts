@@ -11,7 +11,7 @@ export const PROJECTS: Project[] = [
             'CSS',
             'Firebase'
         ],
-        description: 'Task manager inspired by the Kanban system. Create and organize tasks using drag and drop functions, assign users and categories.',
+        translationKey: 'join',
         image: '',
         githubUrl: '',
         liveUrl: ''
@@ -24,7 +24,7 @@ export const PROJECTS: Project[] = [
             'HTML',
             'CSS'
         ],
-        description: 'An underwater adventure game based on object-oriented programming. Help Sharkie explore the ocean, collect coins and poison bottles, and defeat enemies.',
+        translationKey: 'sharkie',
         image: '',
         githubUrl: '',
         liveUrl: ''
@@ -38,7 +38,7 @@ export const PROJECTS: Project[] = [
             'CSS',
             'REST-API'
         ],
-        description: 'An interactive application based on the PokéAPI that displays information about different Pokémon.',
+        translationKey: 'pokedex',
         image: '',
         githubUrl: '',
         liveUrl: ''
