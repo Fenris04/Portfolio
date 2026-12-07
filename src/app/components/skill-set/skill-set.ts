@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { Language } from '../../services/language';
 
 @Component({
     selector: 'app-skill-set',
@@ -7,6 +8,16 @@ import { Component } from '@angular/core';
     styleUrl: './skill-set.scss'
 })
 export class SkillSet {
+
+    /* Language */
+
+    private languageService = inject(Language);
+
+    translations = this.languageService.translations;
+
+
+    /* Skills */
+
     skills = [
         { name: 'HTML', icon: 'HTML.svg' },
         { name: 'CSS', icon: 'CSS.svg' },

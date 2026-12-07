@@ -31,5 +31,22 @@ export const DE = {
         cognition: 'Ich lerne gerne neue Technologien und entwickle meine Programmierkenntnisse kontinuierlich weiter.',
 
         quality: 'Ich begegne Herausforderungen mit analytischem Denken, Kreativität und Ausdauer, um effiziente Lösungen zu finden.'
+    },
+
+    skillSet: {
+        sectionLabel: 'Technologien',
+        title: 'Fähigkeiten',
+
+        introduction: 'Ich habe Erfahrungen mit verschiedenen Frontend-Technologien gesammelt und entwickle gerne moderne, responsive Webanwendungen. Ich bin stets motiviert, neue Technologien zu erlernen und meine Fähigkeiten weiterzuentwickeln.',
+
+        additionalTitle: 'Du brauchst',
+        additionalHighlight: 'weitere Fähigkeiten?',
+
+        additionalText: 'Kontaktiere mich gerne. Ich freue mich darauf, meine bisherigen Kenntnisse zu erweitern.',
+
+        contactButton: 'Lass uns reden',
+
+        growthMindset: 'Lernbereitschaft',
+        growthTooltip: 'Ich interessiere mich besonders dafür, Folgendes zu lernen'
     }
 };

@@ -1,65 +1,104 @@
 <section id="skills" class="skill-set">
-  <div class="content-wrapper skill-content">
-    <!-- Skill Card -->
 
-    <div class="skill-wrapper">
-      <span class="section-label">Technologies</span>
+    <div class="content-wrapper skill-content">
 
-      <div class="skill-card">
-        <h2>Skill Set</h2>
+        <!-- Skill Card -->
 
-        <p>
-          I have gained experience in various frontend technologies and enjoy developing modern,
-          responsive web applications. I am always motivated to learn new technologies and improve
-          my skills.
-        </p>
+        <div class="skill-wrapper">
 
-        <div class="additional-skills">
-          <h3>You need <span>another skill?</span></h3>
+            <span class="section-label">
+                {{ translations().skillSet.sectionLabel }}
+            </span>
 
-          <p>Feel free to contact me. I look forward to expanding on my previous knowledge.</p>
-        </div>
+            <div class="skill-card">
 
-        <a href="#contact" class="contact-button">
-          <span>Let's Talk</span>
-        </a>
-      </div>
-    </div>
+                <h2>{{ translations().skillSet.title }}</h2>
 
-    <!-- Skill Icons -->
+                <p>
+                    {{ translations().skillSet.introduction }}
+                </p>
 
-    <div class="skill-grid">
-      @for (skill of skills; track skill.name) {
-        <div class="skill-item">
-          <img [src]="'assets/icons/tech/' + skill.icon" alt="" />
+                <div class="additional-skills">
 
-          <span>{{ skill.name }}</span>
-        </div>
-      }
+                    <h3>
+                        {{ translations().skillSet.additionalTitle }}
+                        <span>{{ translations().skillSet.additionalHighlight }}</span>
+                    </h3>
 
-      <!-- Growth Mindset -->
+                    <p>
+                        {{ translations().skillSet.additionalText }}
+                    </p>
 
-      <div class="skill-item growth-mindset" tabindex="0">
-        <img src="assets/icons/tech/GrowthMindset.svg" alt="" />
+                </div>
 
-        <span>Growth mindset</span>
+                <a href="#contact" class="contact-button">
+                    <span>{{ translations().skillSet.contactButton }}</span>
+                </a>
 
-        <div class="growth-tooltip">
-          <p>I have a special interest in learning</p>
-
-          <div class="learning-skills">
-            <div>
-              <img class="react-icon" src="assets/icons/tech/React.svg" alt="" />
-              <span>React</span>
             </div>
 
-            <div>
-              <img class="vue-icon" src="assets/icons/tech/Vue-color.svg" alt="" />
-              <span>Vue Js</span>
-            </div>
-          </div>
         </div>
-      </div>
+
+
+        <!-- Skill Icons -->
+
+        <div class="skill-grid">
+
+            @for (skill of skills; track skill.name) {
+                <div class="skill-item">
+
+                    <img
+                        [src]="'assets/icons/tech/' + skill.icon"
+                        alt="">
+
+                    <span>{{ skill.name }}</span>
+
+                </div>
+            }
+
+
+            <!-- Growth Mindset -->
+
+            <div class="skill-item growth-mindset" tabindex="0">
+
+                <img
+                    src="assets/icons/tech/GrowthMindset.svg"
+                    alt="">
+
+                <span>{{ translations().skillSet.growthMindset }}</span>
+
+                <div class="growth-tooltip">
+
+                    <p>{{ translations().skillSet.growthTooltip }}</p>
+
+                    <div class="learning-skills">
+
+                        <div>
+                            <img
+                                class="react-icon"
+                                src="assets/icons/tech/React.svg"
+                                alt="">
+
+                            <span>React</span>
+                        </div>
+
+                        <div>
+                            <img
+                                class="vue-icon"
+                                src="assets/icons/tech/Vue-color.svg"
+                                alt="">
+
+                            <span>Vue Js</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
     </div>
-  </div>
+
 </section>
