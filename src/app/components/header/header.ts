@@ -1,5 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { Language } from '../../services/language';
 
 @Component({
     selector: 'app-header',
@@ -8,20 +9,36 @@ import { RouterLink } from '@angular/router';
     styleUrl: './header.scss'
 })
 export class Header {
-    currentLanguage: 'EN' | 'DE' = 'EN';
+
+    /* Language */
+
+    private languageService = inject(Language);
+
+    currentLanguage = this.languageService.currentLanguage;
+    translations = this.languageService.translations;
+
+
+    /* Mobile Menu */
+
     menuOpen = false;
 
-    // Change language
+
+    /* Toggle Language */
+
     toggleLanguage(): void {
-        this.currentLanguage = this.currentLanguage === 'EN' ? 'DE' : 'EN';
+        this.languageService.toggleLanguage();
     }
 
-    // Toggle mobile menu
+
+    /* Toggle Menu */
+
     toggleMenu(): void {
         this.menuOpen = !this.menuOpen;
     }
 
-    // Close mobile menu
+
+    /* Close Menu */
+
     closeMenu(): void {
         this.menuOpen = false;
     }

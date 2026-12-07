@@ -1,60 +1,85 @@
 <header>
     <div class="content-wrapper header-content">
 
+        <!-- Desktop Navigation -->
+
         <nav class="desktop-nav">
             <button
                 class="language-switch"
                 (click)="toggleLanguage()"
-                [class.german]="currentLanguage === 'DE'"
-                aria-label="Change language">
+                [class.german]="currentLanguage() === 'DE'"
+                [attr.aria-label]="currentLanguage() === 'EN' ? 'Switch to German' : 'Zu Englisch wechseln'">
             </button>
 
-            <a href="#about-me">
-                {{ currentLanguage === 'EN' ? 'About me' : 'Über mich' }}
+            <a routerLink="/" fragment="about-me">
+                {{ translations().header.aboutMe }}
             </a>
 
-            <a href="#skills">Skills</a>
+            <a routerLink="/" fragment="skills">
+                {{ translations().header.skills }}
+            </a>
 
-            <a href="#projects">
-                {{ currentLanguage === 'EN' ? 'Projects' : 'Projekte' }}
+            <a routerLink="/" fragment="projects">
+                {{ translations().header.projects }}
             </a>
         </nav>
 
-        <a href="#" class="logo" aria-label="Home">
+
+        <!-- Logo -->
+
+        <a
+            routerLink="/"
+            class="logo"
+            [attr.aria-label]="currentLanguage() === 'EN' ? 'Home' : 'Startseite'">
             <span>LOGO</span>
         </a>
+
+
+        <!-- Menu Button -->
 
         <button
             class="menu-button"
             (click)="toggleMenu()"
             [class.active]="menuOpen"
             [attr.aria-expanded]="menuOpen"
-            aria-label="Toggle navigation">
+            [attr.aria-label]="currentLanguage() === 'EN' ? 'Toggle navigation' : 'Navigation umschalten'">
             <span></span>
             <span></span>
             <span></span>
         </button>
 
+
+        <!-- Mobile Navigation -->
+
         @if (menuOpen) {
             <nav class="mobile-nav">
 
-                <a href="#about-me" (click)="closeMenu()">
-                    {{ currentLanguage === 'EN' ? 'About me' : 'Über mich' }}
+                <a
+                    routerLink="/"
+                    fragment="about-me"
+                    (click)="closeMenu()">
+                    {{ translations().header.aboutMe }}
                 </a>
 
-                <a href="#skills" (click)="closeMenu()">
-                    Skills
+                <a
+                    routerLink="/"
+                    fragment="skills"
+                    (click)="closeMenu()">
+                    {{ translations().header.skills }}
                 </a>
 
-                <a href="#projects" (click)="closeMenu()">
-                    {{ currentLanguage === 'EN' ? 'Projects' : 'Projekte' }}
+                <a
+                    routerLink="/"
+                    fragment="projects"
+                    (click)="closeMenu()">
+                    {{ translations().header.projects }}
                 </a>
 
                 <button
                     class="language-switch"
                     (click)="toggleLanguage()"
-                    [class.german]="currentLanguage === 'DE'"
-                    aria-label="Change language">
+                    [class.german]="currentLanguage() === 'DE'"
+                    [attr.aria-label]="currentLanguage() === 'EN' ? 'Switch to German' : 'Zu Englisch wechseln'">
                 </button>
 
             </nav>
