@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { Language } from '../../services/language';
 
 @Component({
     selector: 'app-hero',
@@ -7,16 +8,20 @@ import { Component } from '@angular/core';
     styleUrl: './hero.scss'
 })
 export class Hero {
+
+    /* Language */
+
+    private languageService = inject(Language);
+
+    currentLanguage = this.languageService.currentLanguage;
+    translations = this.languageService.translations;
+
+
+    /* Personal Information */
+
     name = 'Dein Name';
     email = 'deine@email.de';
 
     githubUrl = '';
     linkedinUrl = '';
-
-    marqueeItems = [
-        'Available for remote work',
-        'Frontend Developer',
-        'Based in Germany',
-        'Open to work'
-    ];
 }

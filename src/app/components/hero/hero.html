@@ -5,30 +5,32 @@
         <!-- Hero Text -->
 
         <div class="hero-text">
-            <h2>Frontend Developer</h2>
+            <h2>{{ translations().hero.jobTitle }}</h2>
             <h1>{{ name }}</h1>
 
             <div class="hero-buttons">
                 <a href="#projects" class="hero-button">
-                    <span>Check my work</span>
+                    <span>{{ translations().hero.checkWork }}</span>
                 </a>
 
                 <a href="#contact" class="hero-button">
-                    <span>Contact me</span>
+                    <span>{{ translations().hero.contactMe }}</span>
                 </a>
             </div>
         </div>
+
 
         <!-- Scroll Down -->
 
         <div class="left-decoration">
             <a href="#about-me"
                class="scroll-down"
-               aria-label="Scroll to about me">
+               [attr.aria-label]="currentLanguage() === 'EN' ? 'Scroll to about me' : 'Zu Über mich scrollen'">
             </a>
 
             <div class="line"></div>
         </div>
+
 
         <!-- Social Links -->
 
@@ -40,7 +42,7 @@
 
             <a [href]="'mailto:' + email"
                class="social-icon mail-icon"
-               aria-label="Email">
+               [attr.aria-label]="currentLanguage() === 'EN' ? 'Email' : 'E-Mail'">
             </a>
 
             <a [attr.href]="githubUrl || null"
@@ -63,6 +65,7 @@
 
     </div>
 
+
     <!-- Marquee -->
 
     <div class="marquee">
@@ -72,7 +75,7 @@
                 <div class="marquee-group"
                      [attr.aria-hidden]="group === 2 ? 'true' : null">
 
-                    @for (item of marqueeItems; track item) {
+                    @for (item of translations().hero.marquee; track item) {
                         <span>{{ item }}</span>
                         <span class="marquee-dot">•</span>
                     }
