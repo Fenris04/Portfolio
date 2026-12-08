@@ -36,16 +36,19 @@
 
         <div class="right-decoration">
 
-            <a [href]="'mailto:' + email" class="email-link">
+            <a [attr.href]="email ? 'mailto:' + email : null"
+               class="email-link">
                 {{ email }}
             </a>
 
-            <a [href]="'mailto:' + email"
+            <a [attr.href]="email ? 'mailto:' + email : null"
                class="social-icon mail-icon"
-               [attr.aria-label]="currentLanguage() === 'EN' ? 'Email' : 'E-Mail'">
+               [attr.aria-label]="currentLanguage() === 'EN' ? 'Email' : 'E-Mail'"
+               [attr.aria-disabled]="!email">
             </a>
 
             <a [attr.href]="githubUrl || null"
+               [attr.aria-disabled]="!githubUrl"
                target="_blank"
                rel="noopener noreferrer"
                class="social-icon github-icon"
@@ -53,6 +56,7 @@
             </a>
 
             <a [attr.href]="linkedinUrl || null"
+               [attr.aria-disabled]="!linkedinUrl"
                target="_blank"
                rel="noopener noreferrer"
                class="social-icon linkedin-icon"

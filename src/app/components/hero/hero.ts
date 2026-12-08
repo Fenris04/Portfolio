@@ -1,5 +1,6 @@
 import { Component, inject } from '@angular/core';
 import { Language } from '../../services/language';
+import { PERSONAL_DATA } from '../../data/personal.data';
 
 @Component({
     selector: 'app-hero',
@@ -19,9 +20,12 @@ export class Hero {
 
     /* Personal Information */
 
-    name = 'Dein Name';
-    email = 'deine@email.de';
+    name = `${PERSONAL_DATA.firstName} ${PERSONAL_DATA.lastName}`;
+    email = PERSONAL_DATA.email;
 
-    githubUrl = '';
-    linkedinUrl = '';
+
+    /* Social Links */
+
+    githubUrl = PERSONAL_DATA.githubUrl;
+    linkedinUrl = PERSONAL_DATA.linkedinUrl;
 }
