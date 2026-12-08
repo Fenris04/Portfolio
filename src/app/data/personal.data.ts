@@ -1,0 +1,33 @@
+export const PERSONAL_DATA = {
+
+    /* Personal Information */
+
+    firstName: 'Marc',
+    lastName: 'Mähling',
+    email: 'marc.maehling@gmail.com',
+
+
+    /* Address */
+
+    street: 'Amselstieg 5',
+    postalCode: '21644',
+    city: 'Sauensiek',
+    country: 'Germany',
+
+
+    /* Social Links */
+
+    githubUrl: 'https://github.com/Fenris04',
+    linkedinUrl: '',
+
+
+    /* Website */
+
+    websiteUrl: '',
+
+
+    /* Images */
+
+    profileImage: '',
+    logo: ''
+};
