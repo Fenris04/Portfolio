@@ -1,99 +1,143 @@
 <div class="legal-page">
-  <app-header></app-header>
 
-  <main class="legal-content content-wrapper">
-    <!-- Back Button -->
+    <app-header></app-header>
 
-    <a routerLink="/" class="back-link">
-      <span aria-hidden="true">←</span>
-      Back to portfolio
-    </a>
+    <main class="legal-content content-wrapper">
 
-    <!-- Privacy Policy -->
+        <!-- Back Button -->
 
-    <h1>Privacy Policy</h1>
+        <a routerLink="/" class="back-link">
 
-    <section>
-      <h2>1. General Information</h2>
+            <span aria-hidden="true">←</span>
 
-      <p>
-        This privacy policy provides information about the processing of personal data when visiting
-        this portfolio website.
-      </p>
-    </section>
+            {{ translations().legalCommon.backToPortfolio }}
 
-    <section>
-      <h2>2. Data Controller</h2>
-
-      <p>
-        {{ name }}<br />
-        {{ street }}<br />
-        {{ city }}<br />
-        {{ country }}
-      </p>
-
-      <p>
-        Email:
-        <a [href]="'mailto:' + email">
-          {{ email }}
         </a>
-      </p>
-    </section>
 
-    <section>
-      <h2>3. Hosting</h2>
 
-      <p>
-        This website is intended to be hosted by netcup GmbH. Further information about hosting and
-        server log files will be provided here.
-      </p>
-    </section>
+        <!-- Privacy Policy -->
 
-    <section>
-      <h2>4. Contact Form</h2>
+        <h1>{{ translations().privacyPolicy.title }}</h1>
 
-      <p>
-        When using the contact form, your name, email address and message are processed to respond
-        to your inquiry.
-      </p>
-    </section>
 
-    <section>
-      <h2>5. Fonts</h2>
+        <!-- General Information -->
 
-      <p>
-        This website uses locally hosted fonts. The font files are loaded directly from the web
-        server.
-      </p>
-    </section>
+        <section>
 
-    <section>
-      <h2>6. External Links</h2>
+            <h2>{{ translations().privacyPolicy.generalTitle }}</h2>
 
-      <p>
-        This website contains links to external websites, including GitHub, LinkedIn and live
-        demonstrations of portfolio projects.
-      </p>
-    </section>
+            <p>
+                {{ translations().privacyPolicy.generalText }}
+            </p>
 
-    <section>
-      <h2>7. Your Rights</h2>
+        </section>
 
-      <p>
-        Information about your rights regarding the processing of personal data will be provided
-        here.
-      </p>
-    </section>
 
-    <section>
-      <h2>8. Contact</h2>
+        <!-- Data Controller -->
 
-      <p>
-        If you have questions regarding data protection, you can contact me at
-        <a [href]="'mailto:' + email"> {{ email }}. </a>
-      </p>
-    </section>
-  </main>
+        <section>
 
-  <app-footer></app-footer>
+            <h2>{{ translations().privacyPolicy.controllerTitle }}</h2>
+
+            <p>
+                {{ name || translations().legalCommon.namePlaceholder }}<br>
+                {{ street || translations().legalCommon.streetPlaceholder }}<br>
+                {{ city || translations().legalCommon.cityPlaceholder }}<br>
+                {{ translations().legalCommon.country }}
+            </p>
+
+            <p>
+                {{ translations().legalCommon.email }}:
+
+                <a [href]="'mailto:' + email">
+                    {{ email }}
+                </a>
+            </p>
+
+        </section>
+
+
+        <!-- Hosting -->
+
+        <section>
+
+            <h2>{{ translations().privacyPolicy.hostingTitle }}</h2>
+
+            <p>
+                {{ translations().privacyPolicy.hostingText }}
+            </p>
+
+        </section>
+
+
+        <!-- Contact Form -->
+
+        <section>
+
+            <h2>{{ translations().privacyPolicy.contactFormTitle }}</h2>
+
+            <p>
+                {{ translations().privacyPolicy.contactFormText }}
+            </p>
+
+        </section>
+
+
+        <!-- Fonts -->
+
+        <section>
+
+            <h2>{{ translations().privacyPolicy.fontsTitle }}</h2>
+
+            <p>
+                {{ translations().privacyPolicy.fontsText }}
+            </p>
+
+        </section>
+
+
+        <!-- External Links -->
+
+        <section>
+
+            <h2>{{ translations().privacyPolicy.externalLinksTitle }}</h2>
+
+            <p>
+                {{ translations().privacyPolicy.externalLinksText }}
+            </p>
+
+        </section>
+
+
+        <!-- Your Rights -->
+
+        <section>
+
+            <h2>{{ translations().privacyPolicy.rightsTitle }}</h2>
+
+            <p>
+                {{ translations().privacyPolicy.rightsText }}
+            </p>
+
+        </section>
+
+
+        <!-- Contact -->
+
+        <section>
+
+            <h2>{{ translations().privacyPolicy.contactTitle }}</h2>
+
+            <p>
+                {{ translations().privacyPolicy.contactText }}
+
+                <a [href]="'mailto:' + email">{{ email }}</a>.
+            </p>
+
+        </section>
+
+    </main>
+
+    <app-footer></app-footer>
+
 </div>

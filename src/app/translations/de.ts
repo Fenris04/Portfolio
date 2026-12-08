@@ -146,5 +146,57 @@ export const DE = {
 
         backToTop: 'Zurück nach oben',
         navigation: 'Fußzeilennavigation'
+    },
+
+    legalCommon: {
+        backToPortfolio: 'Zurück zum Portfolio',
+        email: 'E-Mail',
+        country: 'Deutschland',
+
+        namePlaceholder: 'Dein Name',
+        streetPlaceholder: 'Straße und Hausnummer',
+        cityPlaceholder: 'PLZ und Ort'
+    },
+
+    legalNotice: {
+        title: 'Impressum',
+
+        imprintTitle: 'Angaben zum Anbieter',
+
+        contactTitle: 'Kontakt',
+
+        websiteTitle: 'Über diese Website',
+        websiteText: 'Diese Portfolio-Website wurde im Rahmen meiner Weiterbildung zum Frontend-Entwickler bei der Developer Akademie erstellt. Sie präsentiert meine Fähigkeiten, Projekte und Erfahrungen in der Frontend-Entwicklung.',
+
+        privacyTitle: 'Datenschutzerklärung',
+        privacyText: 'Informationen zur Verarbeitung personenbezogener Daten findest du in meiner',
+        privacyLink: 'Datenschutzerklärung'
+    },
+
+    privacyPolicy: {
+        title: 'Datenschutzerklärung',
+
+        generalTitle: '1. Allgemeine Informationen',
+        generalText: 'Diese Datenschutzerklärung informiert über die Verarbeitung personenbezogener Daten beim Besuch dieser Portfolio-Website.',
+
+        controllerTitle: '2. Verantwortlicher',
+
+        hostingTitle: '3. Hosting',
+        hostingText: 'Diese Website soll bei der netcup GmbH gehostet werden. Weitere Informationen zum Hosting und zu Server-Logdateien werden hier ergänzt.',
+
+        contactFormTitle: '4. Kontaktformular',
+        contactFormText: 'Bei der Nutzung des Kontaktformulars werden dein Name, deine E-Mail-Adresse und deine Nachricht verarbeitet, um deine Anfrage zu beantworten.',
+
+        fontsTitle: '5. Schriftarten',
+        fontsText: 'Diese Website verwendet lokal eingebundene Schriftarten. Die Schriftdateien werden direkt vom Webserver geladen.',
+
+        externalLinksTitle: '6. Externe Links',
+        externalLinksText: 'Diese Website enthält Links zu externen Websites, darunter GitHub, LinkedIn und Live-Demonstrationen meiner Portfolio-Projekte.',
+
+        rightsTitle: '7. Deine Rechte',
+        rightsText: 'Informationen zu deinen Rechten bezüglich der Verarbeitung personenbezogener Daten werden hier ergänzt.',
+
+        contactTitle: '8. Kontakt',
+        contactText: 'Bei Fragen zum Datenschutz erreichst du mich unter'
     }
 };

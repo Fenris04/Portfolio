@@ -146,5 +146,57 @@ export const EN = {
 
         backToTop: 'Back to top',
         navigation: 'Footer navigation'
+    },
+
+    legalCommon: {
+        backToPortfolio: 'Back to portfolio',
+        email: 'Email',
+        country: 'Germany',
+
+        namePlaceholder: 'Your name',
+        streetPlaceholder: 'Street and house number',
+        cityPlaceholder: 'Postal code and city'
+    },
+
+    legalNotice: {
+        title: 'Legal Notice',
+
+        imprintTitle: 'Imprint',
+
+        contactTitle: 'Contact',
+
+        websiteTitle: 'About this website',
+        websiteText: 'This portfolio website was created as part of my frontend development training at Developer Akademie. It presents my skills, projects and experience in frontend development.',
+
+        privacyTitle: 'Privacy Policy',
+        privacyText: 'Information about the processing of personal data can be found in my',
+        privacyLink: 'privacy policy'
+    },
+
+    privacyPolicy: {
+        title: 'Privacy Policy',
+
+        generalTitle: '1. General Information',
+        generalText: 'This privacy policy provides information about the processing of personal data when visiting this portfolio website.',
+
+        controllerTitle: '2. Data Controller',
+
+        hostingTitle: '3. Hosting',
+        hostingText: 'This website is intended to be hosted by netcup GmbH. Further information about hosting and server log files will be provided here.',
+
+        contactFormTitle: '4. Contact Form',
+        contactFormText: 'When using the contact form, your name, email address and message are processed to respond to your inquiry.',
+
+        fontsTitle: '5. Fonts',
+        fontsText: 'This website uses locally hosted fonts. The font files are loaded directly from the web server.',
+
+        externalLinksTitle: '6. External Links',
+        externalLinksText: 'This website contains links to external websites, including GitHub, LinkedIn and live demonstrations of portfolio projects.',
+
+        rightsTitle: '7. Your Rights',
+        rightsText: 'Information about your rights regarding the processing of personal data will be provided here.',
+
+        contactTitle: '8. Contact',
+        contactText: 'If you have questions regarding data protection, you can contact me at'
     }
 };
