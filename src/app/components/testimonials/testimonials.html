@@ -4,15 +4,16 @@
 
     <div class="content-wrapper">
 
-        <h2>What my colleagues say about me</h2>
+        <h2>{{ translations().testimonials.title }}</h2>
 
     </div>
+
 
     <!-- Testimonial Carousel -->
 
     <div class="carousel">
 
-        @for (testimonial of testimonials;
+        @for (testimonial of testimonials();
               track testimonial.id;
               let i = $index) {
 
@@ -46,6 +47,7 @@
 
     </div>
 
+
     <!-- Carousel Navigation -->
 
     <div class="carousel-navigation">
@@ -53,13 +55,13 @@
         <button
             type="button"
             class="arrow arrow-left"
-            aria-label="Previous testimonial"
+            [attr.aria-label]="translations().testimonials.previous"
             (click)="previousTestimonial()">
         </button>
 
         <div class="navigation-dots">
 
-            @for (testimonial of testimonials;
+            @for (testimonial of testimonials();
                   track testimonial.id;
                   let i = $index) {
 
@@ -68,7 +70,7 @@
                     class="navigation-dot"
                     [class.active]="i === activeIndex"
                     [attr.aria-current]="i === activeIndex ? 'true' : null"
-                    [attr.aria-label]="'Show testimonial ' + (i + 1)"
+                    [attr.aria-label]="translations().testimonials.show + ' ' + (i + 1)"
                     (click)="selectTestimonial(i)">
                 </button>
 
@@ -79,7 +81,7 @@
         <button
             type="button"
             class="arrow arrow-right"
-            aria-label="Next testimonial"
+            [attr.aria-label]="translations().testimonials.next"
             (click)="nextTestimonial()">
         </button>
 

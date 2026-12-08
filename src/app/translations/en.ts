@@ -71,5 +71,34 @@ export const EN = {
         liveTest: 'Live Test',
         screenshot: 'Project Screenshot',
         nextProject: 'Next project'
+    },
+
+    testimonials: {
+        title: 'What my colleagues say about me',
+
+        previous: 'Previous testimonial',
+        next: 'Next testimonial',
+        show: 'Show testimonial',
+
+        items: [
+            {
+                id: 1,
+                name: 'Team Partner 1',
+                role: 'Frontend Developer',
+                text: 'Working together was a great experience. He is a reliable team member who approaches challenges with motivation and a solution-oriented mindset.'
+            },
+            {
+                id: 2,
+                name: 'Team Partner 2',
+                role: 'Frontend Developer',
+                text: 'He brings dedication and creativity to every project. His willingness to learn and support the team makes collaboration enjoyable and productive.'
+            },
+            {
+                id: 3,
+                name: 'Team Partner 3',
+                role: 'Frontend Developer',
+                text: 'He communicates clearly, works independently and always pays attention to the quality of his work. I enjoyed working with him.'
+            }
+        ]
     }
 };

@@ -71,5 +71,34 @@ export const DE = {
         liveTest: 'Live testen',
         screenshot: 'Projekt-Screenshot',
         nextProject: 'Nächstes Projekt'
+    },
+
+    testimonials: {
+        title: 'Was meine Kollegen über mich sagen',
+
+        previous: 'Vorherige Referenz',
+        next: 'Nächste Referenz',
+        show: 'Zeige Referenz',
+
+        items: [
+            {
+                id: 1,
+                name: 'Teampartner 1',
+                role: 'Frontend-Entwickler',
+                text: 'Die Zusammenarbeit war eine großartige Erfahrung. Er ist ein zuverlässiges Teammitglied, das Herausforderungen motiviert und lösungsorientiert angeht.'
+            },
+            {
+                id: 2,
+                name: 'Teampartner 2',
+                role: 'Frontend-Entwickler',
+                text: 'Er bringt Engagement und Kreativität in jedes Projekt ein. Seine Lernbereitschaft und Hilfsbereitschaft machen die Zusammenarbeit angenehm und produktiv.'
+            },
+            {
+                id: 3,
+                name: 'Teampartner 3',
+                role: 'Frontend-Entwickler',
+                text: 'Er kommuniziert klar, arbeitet selbstständig und achtet stets auf die Qualität seiner Arbeit. Die Zusammenarbeit mit ihm hat mir viel Spaß gemacht.'
+            }
+        ]
     }
 };

@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import { Component, inject, computed } from '@angular/core';
+import { Language } from '../../services/language';
 
 @Component({
     selector: 'app-testimonials',
@@ -7,51 +8,52 @@ import { Component } from '@angular/core';
     styleUrl: './testimonials.scss'
 })
 export class Testimonials {
+
+    /* Language */
+
+    private languageService = inject(Language);
+
+    translations = this.languageService.translations;
+
+
+    /* Testimonials */
+
     activeIndex = 0;
 
-    testimonials = [
-        {
-            id: 1,
-            name: 'Team Partner 1',
-            role: 'Frontend Developer',
-            text: 'Working together was a great experience. He is a reliable team member who approaches challenges with motivation and a solution-oriented mindset.'
-        },
-        {
-            id: 2,
-            name: 'Team Partner 2',
-            role: 'Frontend Developer',
-            text: 'He brings dedication and creativity to every project. His willingness to learn and support the team makes collaboration enjoyable and productive.'
-        },
-        {
-            id: 3,
-            name: 'Team Partner 3',
-            role: 'Frontend Developer',
-            text: 'He communicates clearly, works independently and always pays attention to the quality of his work. I enjoyed working with him.'
-        }
-    ];
+    testimonials = computed(() => {
+        return this.translations().testimonials.items;
+    });
 
-    // Show previous testimonial
+
+    /* Show Previous Testimonial */
+
     previousTestimonial(): void {
         this.activeIndex =
-            (this.activeIndex - 1 + this.testimonials.length)
-            % this.testimonials.length;
+            (this.activeIndex - 1 + this.testimonials().length)
+            % this.testimonials().length;
     }
 
-    // Show next testimonial
+
+    /* Show Next Testimonial */
+
     nextTestimonial(): void {
         this.activeIndex =
             (this.activeIndex + 1)
-            % this.testimonials.length;
+            % this.testimonials().length;
     }
 
-    // Select testimonial
+
+    /* Select Testimonial */
+
     selectTestimonial(index: number): void {
         this.activeIndex = index;
     }
 
-    // Get card position
+
+    /* Get Card Position */
+
     getPosition(index: number): string {
-        const length = this.testimonials.length;
+        const length = this.testimonials().length;
 
         if (index === this.activeIndex) {
             return 'active';
