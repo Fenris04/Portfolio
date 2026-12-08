@@ -100,5 +100,40 @@ export const EN = {
                 text: 'He communicates clearly, works independently and always pays attention to the quality of his work. I enjoyed working with him.'
             }
         ]
+    },
+
+    contact: {
+        sectionLabel: 'Contact me',
+        title: "Let's work together",
+        subtitle: 'Got a problem to solve?',
+
+        introduction: 'Contact me through this form. I am interested in hearing from you, knowing your ideas and contributing to your projects with my work.',
+
+        developerQuestion: 'Need a Frontend developer?',
+        developerHighlight: "Let's talk!",
+
+        nameLabel: "What's your name?",
+        namePlaceholder: 'Your name goes here',
+        nameError: 'Oops! It seems your name is missing.',
+
+        emailLabel: "What's your email?",
+        emailPlaceholder: 'youremail@email.com',
+        emailRequired: 'Oops! Your email is required.',
+        emailInvalid: 'Please enter a valid email address.',
+
+        messageLabel: 'How can I help you?',
+        messagePlaceholder: 'Hello, I am interested in...',
+        messageError: 'What do you need to develop?',
+
+        privacyBefore: "I've read the",
+        privacyLink: 'privacy policy',
+        privacyAfter: 'and agree to the processing of my data as outlined.',
+        privacyError: 'Please accept the privacy policy.',
+
+        submitButton: 'Say Hello ;)',
+        sending: 'Sending...',
+
+        successMessage: 'Thank you! Your message has been sent.',
+        failureMessage: 'Something went wrong. Please try again.'
     }
 };

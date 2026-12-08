@@ -7,6 +7,7 @@ import {
 } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 import { HttpClient } from '@angular/common/http';
+import { Language } from '../../services/language';
 
 @Component({
     selector: 'app-contact',
@@ -15,11 +16,27 @@ import { HttpClient } from '@angular/common/http';
     styleUrl: './contact.scss'
 })
 export class Contact {
+
+    /* Language */
+
+    private languageService = inject(Language);
+
+    translations = this.languageService.translations;
+
+
+    /* HTTP Client */
+
     private http = inject(HttpClient);
+
+
+    /* Form Status */
 
     isSending = false;
     submitted = false;
     submitError = false;
+
+
+    /* Contact Form */
 
     contactForm = new FormGroup({
         name: new FormControl('', {
@@ -49,25 +66,31 @@ export class Contact {
         })
     });
 
-    // Check field validation
+
+    /* Check Field Validation */
+
     isInvalid(field: 'name' | 'email' | 'message'): boolean {
         const control = this.contactForm.controls[field];
 
         return control.invalid && control.touched;
     }
 
-    // Get email error
+
+    /* Get Email Error */
+
     getEmailError(): string {
         const email = this.contactForm.controls.email;
 
         if (email.hasError('required')) {
-            return 'Oops! Your email is required.';
+            return this.translations().contact.emailRequired;
         }
 
-        return 'Please enter a valid email address.';
+        return this.translations().contact.emailInvalid;
     }
 
-    // Submit contact form
+
+    /* Submit Contact Form */
+
     onSubmit(): void {
         if (this.contactForm.invalid || this.isSending) {
             return;
@@ -107,13 +130,17 @@ export class Contact {
         });
     }
 
-    // Finish mail request
+
+    /* Finish Mail Request */
+
     finishSending(): void {
         this.isSending = false;
         this.contactForm.enable();
     }
 
-    // Reset submit feedback
+
+    /* Reset Submit Feedback */
+
     resetFeedback(): void {
         this.submitted = false;
         this.submitError = false;

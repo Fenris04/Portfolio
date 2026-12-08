@@ -100,5 +100,40 @@ export const DE = {
                 text: 'Er kommuniziert klar, arbeitet selbstständig und achtet stets auf die Qualität seiner Arbeit. Die Zusammenarbeit mit ihm hat mir viel Spaß gemacht.'
             }
         ]
+    },
+
+    contact: {
+        sectionLabel: 'Kontaktiere mich',
+        title: 'Lass uns zusammenarbeiten',
+        subtitle: 'Du hast eine Herausforderung zu lösen?',
+
+        introduction: 'Kontaktiere mich über dieses Formular. Ich freue mich darauf, von dir zu hören, deine Ideen kennenzulernen und deine Projekte mit meiner Arbeit zu unterstützen.',
+
+        developerQuestion: 'Du brauchst einen Frontend-Entwickler?',
+        developerHighlight: 'Lass uns reden!',
+
+        nameLabel: 'Wie heißt du?',
+        namePlaceholder: 'Hier steht dein Name',
+        nameError: 'Ups! Dein Name fehlt noch.',
+
+        emailLabel: 'Wie lautet deine E-Mail-Adresse?',
+        emailPlaceholder: 'deine@email.de',
+        emailRequired: 'Ups! Deine E-Mail-Adresse fehlt noch.',
+        emailInvalid: 'Bitte gib eine gültige E-Mail-Adresse ein.',
+
+        messageLabel: 'Wie kann ich dir helfen?',
+        messagePlaceholder: 'Hallo, ich interessiere mich für...',
+        messageError: 'Bitte gib eine Nachricht ein.',
+
+        privacyBefore: 'Ich habe die',
+        privacyLink: 'Datenschutzerklärung',
+        privacyAfter: 'gelesen und stimme der darin beschriebenen Verarbeitung meiner Daten zu.',
+        privacyError: 'Bitte akzeptiere die Datenschutzerklärung.',
+
+        submitButton: 'Sag Hallo ;)',
+        sending: 'Wird gesendet...',
+
+        successMessage: 'Vielen Dank! Deine Nachricht wurde gesendet.',
+        failureMessage: 'Etwas ist schiefgelaufen. Bitte versuche es erneut.'
     }
 };
