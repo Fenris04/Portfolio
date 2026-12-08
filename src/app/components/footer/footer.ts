@@ -1,5 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { Language } from '../../services/language';
 
 @Component({
     selector: 'app-footer',
@@ -8,12 +9,27 @@ import { RouterLink } from '@angular/router';
     styleUrl: './footer.scss'
 })
 export class Footer {
+
+    /* Language */
+
+    private languageService = inject(Language);
+
+    translations = this.languageService.translations;
+
+
+    /* Personal Information */
+
     name = 'Dein Name';
     email = 'deine@email.de';
-    location = 'Germany';
+
+
+    /* Social Links */
 
     githubUrl = '';
     linkedinUrl = '';
+
+
+    /* Copyright */
 
     currentYear = new Date().getFullYear();
 }

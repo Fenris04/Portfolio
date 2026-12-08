@@ -135,5 +135,16 @@ export const EN = {
 
         successMessage: 'Thank you! Your message has been sent.',
         failureMessage: 'Something went wrong. Please try again.'
+    },
+
+    footer: {
+        jobTitle: 'Frontend Developer',
+        location: 'Germany',
+        email: 'Email',
+        legalNotice: 'Legal Notice',
+        privacyPolicy: 'Privacy Policy',
+
+        backToTop: 'Back to top',
+        navigation: 'Footer navigation'
     }
 };

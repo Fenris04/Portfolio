@@ -135,5 +135,16 @@ export const DE = {
 
         successMessage: 'Vielen Dank! Deine Nachricht wurde gesendet.',
         failureMessage: 'Etwas ist schiefgelaufen. Bitte versuche es erneut.'
+    },
+
+    footer: {
+        jobTitle: 'Frontend-Entwickler',
+        location: 'Deutschland',
+        email: 'E-Mail',
+        legalNotice: 'Impressum',
+        privacyPolicy: 'Datenschutzerklärung',
+
+        backToTop: 'Zurück nach oben',
+        navigation: 'Fußzeilennavigation'
     }
 };
