@@ -30,4 +30,5 @@ export const PERSONAL_DATA = {
 
     profileImage: '',
     logo: '/assets/images/logo/logo.svg', 
+    logoHover: '/assets/images/logo/logo-hover.svg'
 };
