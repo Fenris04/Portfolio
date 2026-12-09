@@ -75,6 +75,7 @@
 .about-wrapper {
     display: flex;
     flex-direction: column;
+    min-width: 0;
     gap: 16px;
     padding-top: 96px;
 }
@@ -95,6 +96,7 @@
 .about-card {
     display: flex;
     flex-direction: column;
+    min-width: 0;
     gap: 32px;
     padding: 32px;
     border: 1px solid var(--color-primary);
@@ -108,11 +110,13 @@
         line-height: 1.1;
         letter-spacing: -0.03em;
         color: var(--color-primary);
+        overflow-wrap: anywhere;
     }
 
     p {
         font-size: 18px;
         line-height: 1.4;
+        overflow-wrap: anywhere;
     }
 }
 
@@ -142,6 +146,7 @@
     }
 
     p {
+        min-width: 0;
         color: rgba(255, 255, 255, 0.8);
         transition: color 125ms ease;
     }
@@ -170,6 +175,14 @@
     .about-card {
         padding: 24px;
         gap: 24px;
+
+        p {
+            hyphens: auto;
+        }
+    }
+
+    .introduction {
+        text-align: left;
     }
 
     .about-item {
@@ -186,7 +199,7 @@
     }
 
     .about-content {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: 48px;
     }
 
@@ -248,5 +261,24 @@
 
     .image-placeholder {
         font-size: 16px;
+    }
+}
+
+
+/* Extra Small Mobile */
+
+@media (max-width: 360px) {
+    .about-card {
+        padding: 24px 16px;
+        gap: 20px;
+    }
+
+    .about-item {
+        gap: 12px;
+
+        img {
+            width: 28px;
+            height: 28px;
+        }
     }
 }
