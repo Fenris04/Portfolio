@@ -27,6 +27,7 @@ export class Footer {
     /* Logo */
 
     logo = PERSONAL_DATA.logo;
+    logoHover = PERSONAL_DATA.logoHover;
 
 
     /* Social Links */

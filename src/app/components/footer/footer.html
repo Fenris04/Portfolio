@@ -9,10 +9,21 @@
             <a
                 class="footer-logo"
                 href="#"
+                [class.has-hover]="!!logoHover"
                 [attr.aria-label]="translations().footer.backToTop">
 
                 @if (logo) {
-                    <img [src]="logo" alt="">
+                    <img
+                        class="logo-default"
+                        [src]="logo"
+                        alt="">
+
+                    @if (logoHover) {
+                        <img
+                            class="logo-hover"
+                            [src]="logoHover"
+                            alt="">
+                    }
                 } @else {
                     <span>LOGO</span>
                 }
