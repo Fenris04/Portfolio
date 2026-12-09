@@ -22,6 +22,7 @@ export class Header {
     /* Logo */
 
     logo = PERSONAL_DATA.logo;
+    logoHover = PERSONAL_DATA.logoHover;
 
 
     /* Mobile Menu */

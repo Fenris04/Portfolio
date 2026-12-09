@@ -30,10 +30,21 @@
         <a
             routerLink="/"
             class="logo"
+            [class.has-hover]="!!logoHover"
             [attr.aria-label]="currentLanguage() === 'EN' ? 'Home' : 'Startseite'">
 
             @if (logo) {
-                <img [src]="logo" alt="">
+                <img
+                    class="logo-default"
+                    [src]="logo"
+                    alt="">
+
+                @if (logoHover) {
+                    <img
+                        class="logo-hover"
+                        [src]="logoHover"
+                        alt="">
+                }
             } @else {
                 <span>LOGO</span>
             }
