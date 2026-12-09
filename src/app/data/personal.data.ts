@@ -29,5 +29,5 @@ export const PERSONAL_DATA = {
     /* Images */
 
     profileImage: '',
-    logo: ''
+    logo: '/assets/images/logo/logo.svg', 
 };
