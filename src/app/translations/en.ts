@@ -164,6 +164,7 @@ export const EN = {
         imprintTitle: 'Imprint',
 
         contactTitle: 'Contact',
+        contactFormLink: 'Go to contact form',
 
         websiteTitle: 'About this website',
         websiteText: 'This portfolio website was created as part of my frontend development training at Developer Akademie. It presents my skills, projects and experience in frontend development.',

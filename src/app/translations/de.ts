@@ -164,6 +164,7 @@ export const DE = {
         imprintTitle: 'Angaben zum Anbieter',
 
         contactTitle: 'Kontakt',
+        contactFormLink: 'Zum Kontaktformular',
 
         websiteTitle: 'Über diese Website',
         websiteText: 'Diese Portfolio-Website wurde im Rahmen meiner Weiterbildung zum Frontend-Entwickler bei der Developer Akademie erstellt. Sie präsentiert meine Fähigkeiten, Projekte und Erfahrungen in der Frontend-Entwicklung.',
