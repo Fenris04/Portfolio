@@ -24,25 +24,25 @@ export const DE = {
         profileImage: 'Profilbild',
         profileImageAlt: 'Porträt des Frontend-Entwicklers',
 
-        introduction: 'Ich bin ein leidenschaftlicher Frontend-Entwickler, der gerne moderne, responsive und benutzerfreundliche Webanwendungen entwickelt.',
+        introduction: 'Ursprünglich war ich als Steuerfachangestellter tätig. Durch mein privates Interesse an JavaScript entdeckte ich meine Begeisterung für die Softwareentwicklung und entschied mich, mein Hobby zum Beruf zu machen. Besonders faszinieren mich die Komplexität und die vielseitigen Möglichkeiten des Programmierens.',
 
-        location: 'Ich lebe in Deutschland und bin offen für Remote-Arbeit.',
+        location: 'Ich lebe in Deutschland und bin flexibel, was meinen Arbeitsplatz betrifft. Ob remote, hybrid oder vor Ort – ich bin offen für verschiedene Arbeitsmodelle.',
 
-        cognition: 'Ich lerne gerne neue Technologien und entwickle meine Programmierkenntnisse kontinuierlich weiter.',
+        cognition: 'Ich erweitere gerne mein technisches Wissen und interessiere mich dafür, wie Technologien im Hintergrund funktionieren. Langfristig möchte ich meine Kenntnisse auch im Bereich Cybersecurity vertiefen.',
 
-        quality: 'Ich begegne Herausforderungen mit analytischem Denken, Kreativität und Ausdauer, um effiziente Lösungen zu finden.'
+        quality: 'Durchhaltevermögen und kritisches Hinterfragen zeichnen mich aus. Bei komplexen Herausforderungen gebe ich nicht vorschnell auf, sondern versuche, Zusammenhänge zu verstehen und nachhaltige Lösungen zu finden.'
     },
 
     skillSet: {
         sectionLabel: 'Technologien',
         title: 'Fähigkeiten',
 
-        introduction: 'Ich habe Erfahrungen mit verschiedenen Frontend-Technologien gesammelt und entwickle gerne moderne, responsive Webanwendungen. Ich bin stets motiviert, neue Technologien zu erlernen und meine Fähigkeiten weiterzuentwickeln.',
+        introduction: 'Während meiner Weiterbildung zum Frontend-Entwickler habe ich praktische Erfahrungen mit verschiedenen Webtechnologien gesammelt und diese in eigenen Projekten angewendet. Mich motiviert es, neue Technologien zu verstehen, komplexe Herausforderungen zu lösen und meine technischen Fähigkeiten kontinuierlich auszubauen.',
 
         additionalTitle: 'Du brauchst',
         additionalHighlight: 'weitere Fähigkeiten?',
 
-        additionalText: 'Kontaktiere mich gerne. Ich freue mich darauf, meine bisherigen Kenntnisse zu erweitern.',
+        additionalText: 'Ich bin offen für neue Technologien und Herausforderungen. Gerne erweitere ich meine Kenntnisse, um mich an neue Projektanforderungen anzupassen.',
 
         contactButton: 'Lass uns reden',
 

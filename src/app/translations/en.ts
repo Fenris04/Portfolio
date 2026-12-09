@@ -24,25 +24,25 @@ export const EN = {
         profileImage: 'Profile image',
         profileImageAlt: 'Portrait of the frontend developer',
 
-        introduction: 'I am a passionate frontend developer who enjoys creating modern, responsive and user-friendly web applications.',
+        introduction: 'I previously worked as a tax clerk. Through my personal interest in JavaScript, I discovered my passion for software development and decided to turn my hobby into a career. I am particularly fascinated by the complexity and versatility of programming.',
 
-        location: 'Based in Germany and open to remote work opportunities.',
+        location: 'Based in Germany, I am flexible regarding my workplace and open to remote, hybrid and on-site opportunities.',
 
-        cognition: 'I enjoy learning new technologies and continuously improving my programming skills.',
+        cognition: 'I enjoy expanding my technical knowledge and understanding how technologies work behind the scenes. In the long term, I also aim to deepen my knowledge of cybersecurity.',
 
-        quality: 'I approach challenges with analytical thinking, creativity and persistence to find efficient solutions.'
+        quality: 'Persistence and critical thinking are among my strengths. When facing complex challenges, I strive to understand the underlying problems and find sustainable solutions rather than giving up.'
     },
 
     skillSet: {
         sectionLabel: 'Technologies',
         title: 'Skill Set',
 
-        introduction: 'I have gained experience in various frontend technologies and enjoy developing modern, responsive web applications. I am always motivated to learn new technologies and improve my skills.',
+        introduction: 'During my frontend development training, I gained practical experience with various web technologies and applied them in my own projects. I am motivated by understanding new technologies, solving complex challenges and continuously improving my technical skills.',
 
         additionalTitle: 'You need',
         additionalHighlight: 'another skill?',
 
-        additionalText: 'Feel free to contact me. I look forward to expanding on my previous knowledge.',
+        additionalText: 'I am open to new technologies and challenges. I enjoy expanding my knowledge to adapt to new project requirements.',
 
         contactButton: "Let's Talk",
 
