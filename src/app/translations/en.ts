@@ -57,11 +57,11 @@ export const EN = {
         introduction: 'Explore a selection of my work here - Interact with projects to see my skills in action.',
 
         descriptions: {
-            join: 'Task manager inspired by the Kanban system. Create and organize tasks using drag and drop functions, assign users and categories.',
+            join: 'A responsive Kanban task manager featuring user authentication, contact management and an interactive task board. Tasks can be created, organized, prioritized and assigned to contacts. Firebase provides data storage and user authentication.',
 
-            sharkie: 'An underwater adventure game based on object-oriented programming. Help Sharkie explore the ocean, collect coins and poison bottles, and defeat enemies.',
+            sharkie: 'A browser-based 2D underwater adventure game built with object-oriented JavaScript and the HTML5 Canvas API. Collect coins and poison bottles, fight enemies and defeat the final boss. The game features animations, sound effects, keyboard and touch controls.',
 
-            pokedex: 'An interactive application based on the PokéAPI that displays information about different Pokémon.'
+            pokedex: 'An interactive, responsive Pokédex web application that retrieves Pokémon data from the PokéAPI. Discover different Pokémon, search by name and explore detailed information about their characteristics, abilities and base stats.'
         }
     },
 

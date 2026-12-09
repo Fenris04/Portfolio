@@ -57,11 +57,11 @@ export const DE = {
         introduction: 'Entdecke eine Auswahl meiner Arbeiten. Interagiere mit den Projekten, um meine Fähigkeiten in Aktion zu erleben.',
 
         descriptions: {
-            join: 'Ein vom Kanban-System inspirierter Aufgabenmanager. Erstelle und organisiere Aufgaben per Drag-and-drop und weise ihnen Benutzer und Kategorien zu.',
+            join: 'Ein responsiver Kanban-Aufgabenmanager mit Benutzeranmeldung, Kontaktverwaltung und interaktivem Aufgabenboard. Aufgaben können erstellt, organisiert, priorisiert und Kontakten zugewiesen werden. Firebase ermöglicht die Speicherung der Daten und die Benutzerauthentifizierung.',
 
-            sharkie: 'Ein Unterwasser-Abenteuerspiel auf Basis objektorientierter Programmierung. Hilf Sharkie dabei, den Ozean zu erkunden, Münzen und Giftflaschen zu sammeln und Gegner zu besiegen.',
+            sharkie: 'Ein browserbasiertes 2D-Unterwasser-Abenteuerspiel, entwickelt mit objektorientiertem JavaScript und der HTML5 Canvas API. Sammle Münzen und Giftflaschen, bekämpfe Gegner und besiege den Endboss. Das Spiel bietet Animationen, Soundeffekte sowie Tastatur- und Touch-Steuerung.',
 
-            pokedex: 'Eine interaktive Anwendung auf Basis der PokéAPI, die Informationen über verschiedene Pokémon anzeigt.'
+            pokedex: 'Eine interaktive, responsive Pokédex-Webanwendung, die Pokémon-Daten über die PokéAPI abruft. Entdecke verschiedene Pokémon, suche gezielt nach Namen und erkunde detaillierte Informationen zu ihren Eigenschaften, Fähigkeiten und Basiswerten.'
         }
     },
 
