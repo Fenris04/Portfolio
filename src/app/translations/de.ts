@@ -159,45 +159,125 @@ export const DE = {
     },
 
     legalNotice: {
-        title: 'Impressum',
+            title: 'Impressum',
 
-        imprintTitle: 'Angaben zum Anbieter',
+            imprintTitle: 'Angaben zum Anbieter',
 
-        contactTitle: 'Kontakt',
-        contactFormLink: 'Zum Kontaktformular',
+            contactTitle: 'Kontakt',
+            contactFormLink: 'Zum Kontaktformular',
 
-        websiteTitle: 'Über diese Website',
-        websiteText: 'Diese Portfolio-Website wurde im Rahmen meiner Weiterbildung zum Frontend-Entwickler bei der Developer Akademie erstellt. Sie präsentiert meine Fähigkeiten, Projekte und Erfahrungen in der Frontend-Entwicklung.',
+            websiteTitle: 'Über diese Website',
+            websiteText: 'Diese Portfolio-Website wurde im Rahmen meiner Weiterbildung zum Frontend-Entwickler bei der Developer Akademie erstellt. Sie präsentiert meine Fähigkeiten, Projekte und Erfahrungen in der Frontend-Entwicklung.',
 
-        privacyTitle: 'Datenschutzerklärung',
-        privacyText: 'Informationen zur Verarbeitung personenbezogener Daten findest du in meiner',
-        privacyLink: 'Datenschutzerklärung'
-    },
+            privacyTitle: 'Datenschutzerklärung',
+            privacyText: 'Informationen zur Verarbeitung personenbezogener Daten findest du in meiner',
+            privacyLink: 'Datenschutzerklärung'
+        },
 
-    privacyPolicy: {
+        privacyPolicy: {
         title: 'Datenschutzerklärung',
 
         generalTitle: '1. Allgemeine Informationen',
-        generalText: 'Diese Datenschutzerklärung informiert über die Verarbeitung personenbezogener Daten beim Besuch dieser Portfolio-Website.',
+
+        generalText: 'Diese Datenschutzerklärung informiert dich über die Verarbeitung personenbezogener Daten bei der Nutzung meiner Portfolio-Website. Personenbezogene Daten sind Informationen, die sich auf eine identifizierte oder   identifizierbare natürliche Person beziehen.',
+
 
         controllerTitle: '2. Verantwortlicher',
 
+
         hostingTitle: '3. Hosting',
-        hostingText: 'Diese Website soll bei der netcup GmbH gehostet werden. Weitere Informationen zum Hosting und zu Server-Logdateien werden hier ergänzt.',
 
-        contactFormTitle: '4. Kontaktformular',
-        contactFormText: 'Bei der Nutzung des Kontaktformulars werden dein Name, deine E-Mail-Adresse und deine Nachricht verarbeitet, um deine Anfrage zu beantworten.',
+        hostingText: 'Diese Website wird bei der netcup GmbH gehostet. Der Hostinganbieter stellt die technische Infrastruktur für den Betrieb der Website bereit und verarbeitet dabei personenbezogene Daten, die bei der Nutzung der Website     anfallen.',
 
-        fontsTitle: '5. Schriftarten',
-        fontsText: 'Diese Website verwendet lokal eingebundene Schriftarten. Die Schriftdateien werden direkt vom Webserver geladen.',
+        hostingLegalBasis: 'Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO. Mein berechtigtes Interesse besteht in der sicheren, zuverlässigen und technisch funktionsfähigen Bereitstellung dieser Website.',
 
-        externalLinksTitle: '6. Externe Links',
-        externalLinksText: 'Diese Website enthält Links zu externen Websites, darunter GitHub, LinkedIn und Live-Demonstrationen meiner Portfolio-Projekte.',
+        hostingLink: 'Datenschutzerklärung von netcup',
 
-        rightsTitle: '7. Deine Rechte',
-        rightsText: 'Informationen zu deinen Rechten bezüglich der Verarbeitung personenbezogener Daten werden hier ergänzt.',
 
-        contactTitle: '8. Kontakt',
-        contactText: 'Bei Fragen zum Datenschutz erreichst du mich unter'
+        logsTitle: '4. Server-Logdateien',
+
+        logsText: 'Beim Aufruf dieser Website werden technisch erforderliche Informationen an den Webserver übermittelt. Abhängig von der Serverkonfiguration können insbesondere folgende Daten in Server-Logdateien erfasst werden:',
+
+        logItems: [
+            'IP-Adresse',
+            'Datum und Uhrzeit des Zugriffs',
+            'Aufgerufene Seite oder Datei',
+            'HTTP-Statuscode',
+            'Übertragene Datenmenge',
+            'Referrer-URL',
+            'Browserinformationen und Betriebssystem'
+        ],
+
+        logsPurpose: 'Die Verarbeitung dient der technischen Bereitstellung der Website, der Fehleranalyse sowie der Gewährleistung der Sicherheit und Stabilität des Systems. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO.',
+
+        logsRetention: 'Die Speicherdauer der Server-Logdateien richtet sich nach der Konfiguration des Webhostings und den technischen Sicherheitsanforderungen. Die konkrete Speicherdauer wird vor der Veröffentlichung dieser Website überprüft und     hier ergänzt.',
+
+
+        contactFormTitle: '5. Kontaktformular und E-Mail-Kontakt',
+
+        contactFormText: 'Wenn du mich über das Kontaktformular oder per E-Mail kontaktierst, verarbeite ich die von dir übermittelten Daten. Beim Kontaktformular sind dies dein Name, deine E-Mail-Adresse und deine Nachricht. Die Angaben werden    über ein serverseitiges PHP-Skript per E-Mail an mich weitergeleitet und zur Bearbeitung deiner Anfrage verwendet.',
+
+        contactFormLegalBasis: 'Die Verarbeitung erfolgt zur Bearbeitung deiner Anfrage auf Grundlage meines berechtigten Interesses an der Kommunikation gemäß Art. 6 Abs. 1 lit. f DSGVO. Soweit die Anfrage der Durchführung vorvertraglicher    Maßnahmen oder der Erfüllung eines Vertrags dient, erfolgt die Verarbeitung gemäß Art. 6 Abs. 1 lit. b DSGVO.',
+
+        contactFormRetention: 'Die übermittelten Daten werden gelöscht, sobald deine Anfrage abschließend bearbeitet wurde und keine gesetzlichen Aufbewahrungspflichten oder sonstigen rechtlichen Gründe einer Löschung entgegenstehen.',
+
+        contactFormRequired: 'Die Bereitstellung deiner Daten ist freiwillig. Ohne die erforderlichen Angaben kann das Kontaktformular jedoch nicht genutzt und deine Anfrage gegebenenfalls nicht beantwortet werden.',
+
+
+        storageTitle: '6. Lokale Speicherung im Browser',
+
+        storageText: 'Diese Website verwendet den Local Storage deines Browsers, um deine ausgewählte Sprache zu speichern. Unter dem Schlüssel "language" wird gespeichert, ob du die deutsche oder englische Version der Website ausgewählt hast.     Diese Information wird durch die Sprachfunktion nicht an den Server übertragen und nicht zu Werbe- oder Trackingzwecken verwendet.',
+
+        storageLegalBasis: 'Die Speicherung dient der Bereitstellung der von dir gewünschten Spracheinstellung. Soweit sie hierfür unbedingt erforderlich ist, erfolgt sie gemäß § 25 Abs. 2 Nr. 2 TDDDG.',
+
+        storageRetention: 'Die Spracheinstellung bleibt lokal in deinem Browser gespeichert, bis du sie änderst oder die gespeicherten Website-Daten in deinem Browser löschst.',
+
+
+        fontsTitle: '7. Schriftarten',
+
+        fontsText: 'Diese Website verwendet die Schriftarten Fira Code und Karla. Die Schriftdateien sind lokal auf dem Webserver gespeichert. Beim Laden der Schriftarten wird keine Verbindung zu einem externen Schriftanbieter hergestellt.',
+
+
+        externalLinksTitle: '8. Externe Links',
+
+        externalLinksText: 'Diese Website enthält Verlinkungen zu externen Websites und Live-Demonstrationen meiner Projekte. Beim Öffnen eines Links können personenbezogene Daten durch den jeweiligen Anbieter der Zielseite verarbeitet werden. Für     diese Verarbeitung gelten die Datenschutzbestimmungen der jeweiligen Zielseite. Die Live-Demonstrationen können eigene Dienste und Datenverarbeitungen verwenden.',
+
+
+        encryptionTitle: '9. SSL- und TLS-Verschlüsselung',
+
+        encryptionText: 'Für die Veröffentlichung dieser Website ist eine verschlüsselte HTTPS-Verbindung vorgesehen. Dadurch sollen die zwischen deinem Browser und dem Webserver übertragenen Daten vor unbefugtem Zugriff geschützt werden.',
+
+
+        rightsTitle: '10. Deine Rechte',
+
+        rightsText: 'Nach Maßgabe der Datenschutz-Grundverordnung stehen dir insbesondere folgende Rechte zu:',
+
+        rightsItems: [
+            'Recht auf Auskunft gemäß Art. 15 DSGVO',
+            'Recht auf Berichtigung gemäß Art. 16 DSGVO',
+            'Recht auf Löschung gemäß Art. 17 DSGVO',
+            'Recht auf Einschränkung der Verarbeitung gemäß Art. 18 DSGVO',
+            'Recht auf Datenübertragbarkeit gemäß Art. 20 DSGVO',
+            'Recht auf Widerspruch gemäß Art. 21 DSGVO'
+        ],
+
+        withdrawalText: 'Soweit eine Verarbeitung auf deiner Einwilligung beruht, kannst du diese gemäß Art. 7 Abs. 3 DSGVO jederzeit mit Wirkung für die Zukunft widerrufen. Die Rechtmäßigkeit der bis zum Widerruf erfolgten Verarbeitung bleibt     unberührt.',
+
+
+        objectionTitle: '11. Widerspruchsrecht',
+
+        objectionText: 'Du hast gemäß Art. 21 DSGVO das Recht, aus Gründen, die sich aus deiner besonderen Situation ergeben, jederzeit gegen die Verarbeitung deiner personenbezogenen Daten auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO Widerspruch  einzulegen. Die Verarbeitung wird dann eingestellt, sofern keine zwingenden schutzwürdigen Gründe für die weitere Verarbeitung vorliegen, die deine Interessen, Rechte und Freiheiten überwiegen, oder die Verarbeitung der Geltendmachung,  Ausübung oder Verteidigung von Rechtsansprüchen dient.',
+
+
+        complaintTitle: '12. Beschwerderecht',
+
+        complaintText: 'Du hast gemäß Art. 77 DSGVO das Recht, dich bei einer Datenschutzaufsichtsbehörde zu beschweren, insbesondere in dem Mitgliedstaat deines gewöhnlichen Aufenthaltsorts, deines Arbeitsplatzes oder des Orts des mutmaßlichen    Verstoßes.',
+
+        authorityLink: 'Der Landesbeauftragte für den Datenschutz Niedersachsen',
+
+
+        contactTitle: '13. Kontakt',
+
+        contactText: 'Bei Fragen zum Datenschutz oder zur Ausübung deiner Rechte erreichst du mich unter'
     }
 };

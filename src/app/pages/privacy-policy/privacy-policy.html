@@ -71,6 +71,54 @@
                 {{ translations().privacyPolicy.hostingText }}
             </p>
 
+            <p>
+                {{ translations().privacyPolicy.hostingLegalBasis }}
+            </p>
+
+            <p>
+
+                <a
+                    href="https://www.netcup.com/de/kontakt/datenschutzerklaerung"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    {{ translations().privacyPolicy.hostingLink }}
+
+                </a>
+
+            </p>
+
+        </section>
+
+
+        <!-- Server Logs -->
+
+        <section>
+
+            <h2>{{ translations().privacyPolicy.logsTitle }}</h2>
+
+            <p>
+                {{ translations().privacyPolicy.logsText }}
+            </p>
+
+            <ul>
+
+                @for (item of translations().privacyPolicy.logItems; track item) {
+
+                    <li>{{ item }}</li>
+
+                }
+
+            </ul>
+
+            <p>
+                {{ translations().privacyPolicy.logsPurpose }}
+            </p>
+
+            <p>
+                {{ translations().privacyPolicy.logsRetention }}
+            </p>
+
         </section>
 
 
@@ -82,6 +130,39 @@
 
             <p>
                 {{ translations().privacyPolicy.contactFormText }}
+            </p>
+
+            <p>
+                {{ translations().privacyPolicy.contactFormLegalBasis }}
+            </p>
+
+            <p>
+                {{ translations().privacyPolicy.contactFormRetention }}
+            </p>
+
+            <p>
+                {{ translations().privacyPolicy.contactFormRequired }}
+            </p>
+
+        </section>
+
+
+        <!-- Local Storage -->
+
+        <section>
+
+            <h2>{{ translations().privacyPolicy.storageTitle }}</h2>
+
+            <p>
+                {{ translations().privacyPolicy.storageText }}
+            </p>
+
+            <p>
+                {{ translations().privacyPolicy.storageLegalBasis }}
+            </p>
+
+            <p>
+                {{ translations().privacyPolicy.storageRetention }}
             </p>
 
         </section>
@@ -113,6 +194,19 @@
         </section>
 
 
+        <!-- Encryption -->
+
+        <section>
+
+            <h2>{{ translations().privacyPolicy.encryptionTitle }}</h2>
+
+            <p>
+                {{ translations().privacyPolicy.encryptionText }}
+            </p>
+
+        </section>
+
+
         <!-- Your Rights -->
 
         <section>
@@ -121,6 +215,59 @@
 
             <p>
                 {{ translations().privacyPolicy.rightsText }}
+            </p>
+
+            <ul>
+
+                @for (item of translations().privacyPolicy.rightsItems; track item) {
+
+                    <li>{{ item }}</li>
+
+                }
+
+            </ul>
+
+            <p>
+                {{ translations().privacyPolicy.withdrawalText }}
+            </p>
+
+        </section>
+
+
+        <!-- Right to Object -->
+
+        <section>
+
+            <h2>{{ translations().privacyPolicy.objectionTitle }}</h2>
+
+            <p>
+                {{ translations().privacyPolicy.objectionText }}
+            </p>
+
+        </section>
+
+
+        <!-- Right to Complain -->
+
+        <section>
+
+            <h2>{{ translations().privacyPolicy.complaintTitle }}</h2>
+
+            <p>
+                {{ translations().privacyPolicy.complaintText }}
+            </p>
+
+            <p>
+
+                <a
+                    href="https://lfd.niedersachsen.de/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    {{ translations().privacyPolicy.authorityLink }}
+
+                </a>
+
             </p>
 
         </section>

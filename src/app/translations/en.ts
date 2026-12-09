@@ -178,26 +178,106 @@ export const EN = {
         title: 'Privacy Policy',
 
         generalTitle: '1. General Information',
-        generalText: 'This privacy policy provides information about the processing of personal data when visiting this portfolio website.',
+
+        generalText: 'This privacy policy provides information about the processing of personal data when using my portfolio website. Personal data is information relating to an identified or identifiable natural person.',
+
 
         controllerTitle: '2. Data Controller',
 
+
         hostingTitle: '3. Hosting',
-        hostingText: 'This website is intended to be hosted by netcup GmbH. Further information about hosting and server log files will be provided here.',
 
-        contactFormTitle: '4. Contact Form',
-        contactFormText: 'When using the contact form, your name, email address and message are processed to respond to your inquiry.',
+        hostingText: 'This website is hosted by netcup GmbH. The hosting provider supplies the technical infrastructure required to operate the website and processes personal data generated when the website is used.',
 
-        fontsTitle: '5. Fonts',
-        fontsText: 'This website uses locally hosted fonts. The font files are loaded directly from the web server.',
+        hostingLegalBasis: 'The processing is based on Article 6(1)(f) GDPR. My legitimate interest is the secure, reliable and technically functional provision of this website.',
 
-        externalLinksTitle: '6. External Links',
-        externalLinksText: 'This website contains links to external websites, including GitHub, LinkedIn and live demonstrations of portfolio projects.',
+        hostingLink: 'Privacy policy of netcup',
 
-        rightsTitle: '7. Your Rights',
-        rightsText: 'Information about your rights regarding the processing of personal data will be provided here.',
 
-        contactTitle: '8. Contact',
-        contactText: 'If you have questions regarding data protection, you can contact me at'
+        logsTitle: '4. Server Log Files',
+
+        logsText: 'When accessing this website, technically necessary information is transmitted to the web server. Depending on the server configuration, the following information may be recorded in server log files:',
+
+        logItems: [
+            'IP address',
+            'Date and time of access',
+            'Requested page or file',
+            'HTTP status code',
+            'Amount of data transferred',
+            'Referrer URL',
+            'Browser information and operating system'
+        ],
+
+        logsPurpose: 'The processing is necessary to provide the website, identify technical errors and ensure system security and stability. The legal basis is Article 6(1)(f) GDPR.',
+
+        logsRetention: 'The retention period of server log files depends on the web hosting configuration and technical security requirements. The specific retention period will be verified and added here before this website is published.',
+
+
+        contactFormTitle: '5. Contact Form and Email Communication',
+
+        contactFormText: 'When you contact me through the contact form or by email, I process the information you provide. When using the contact form, this includes your name, email address and message. The information is forwarded to me by email using a server-side PHP script and is used to respond to your inquiry.',
+
+        contactFormLegalBasis: 'The processing is based on my legitimate interest in responding to inquiries pursuant to Article 6(1)(f) GDPR. Where an inquiry relates to pre-contractual measures or the performance of a contract, processing is based on Article 6(1)(b) GDPR.',
+
+        contactFormRetention: 'The information provided will be deleted once your inquiry has been fully resolved, unless statutory retention obligations or other legal grounds prevent its deletion.',
+
+        contactFormRequired: 'Providing your personal data is voluntary. However, without the required information, the contact form cannot be used and it may not be possible to respond to your inquiry.',
+
+
+        storageTitle: '6. Local Browser Storage',
+
+        storageText: 'This website uses your browser local storage to save your selected language. The key "language" stores whether you have selected the German or English version of the website. This information is not transmitted to the server by the language selection feature and is not used for advertising or tracking purposes.',
+
+        storageLegalBasis: 'The storage serves to provide your requested language preference. Where it is strictly necessary for this purpose, it is based on Section 25(2)(2) of the German Telecommunications Digital Services Data Protection Act (TDDDG).',
+
+        storageRetention: 'Your language preference remains stored locally in your browser until you change it or delete the stored website data in your browser.',
+
+
+        fontsTitle: '7. Fonts',
+
+        fontsText: 'This website uses the Fira Code and Karla fonts. The font files are stored locally on the web server. No connection to an external font provider is established when loading these fonts.',
+
+
+        externalLinksTitle: '8. External Links',
+
+        externalLinksText: 'This website contains links to external websites and live demonstrations of my projects. When opening a link, personal data may be processed by the provider of the destination website. Such processing is governed by the privacy policy of the respective destination website. Live demonstrations may use separate services and data processing activities.',
+
+
+        encryptionTitle: '9. SSL and TLS Encryption',
+
+        encryptionText: 'An encrypted HTTPS connection is planned for the publication of this website. This is intended to protect data transmitted between your browser and the web server against unauthorized access.',
+
+
+        rightsTitle: '10. Your Rights',
+
+        rightsText: 'Under the General Data Protection Regulation, you have the following rights, subject to the applicable legal requirements:',
+
+        rightsItems: [
+            'Right of access under Article 15 GDPR',
+            'Right to rectification under Article 16 GDPR',
+            'Right to erasure under Article 17 GDPR',
+            'Right to restriction of processing under Article 18 GDPR',
+            'Right to data portability under Article 20 GDPR',
+            'Right to object under Article 21 GDPR'
+        ],
+
+        withdrawalText: 'Where processing is based on your consent, you may withdraw that consent at any time with effect for the future pursuant to Article 7(3) GDPR. The withdrawal does not affect the lawfulness of processing carried out before  the withdrawal.',
+
+
+        objectionTitle: '11. Right to Object',
+
+        objectionText: 'Under Article 21 GDPR, you have the right to object at any time, on grounds relating to your particular situation, to the processing of your personal data based on Article 6(1)(f) GDPR. Processing will cease unless  compelling legitimate grounds for continued processing override your interests, rights and freedoms, or processing is necessary for the establishment, exercise or defence of legal claims.',
+
+
+        complaintTitle: '12. Right to Lodge a Complaint',
+
+        complaintText: 'Under Article 77 GDPR, you have the right to lodge a complaint with a data protection supervisory authority, particularly in the Member State of your habitual residence, place of work or place of the alleged infringement.',
+
+        authorityLink: 'State Commissioner for Data Protection of Lower Saxony',
+
+
+        contactTitle: '13. Contact',
+
+        contactText: 'If you have questions regarding data protection or wish to exercise your rights, you can contact me at'
     }
 };
