@@ -142,7 +142,7 @@ export const DE = {
         location: 'Deutschland',
         email: 'E-Mail',
         legalNotice: 'Impressum',
-        privacyPolicy: 'Datenschutzerklärung',
+        privacyPolicy: 'Datenschutz\u00ADerklärung',
 
         backToTop: 'Zurück nach oben',
         navigation: 'Fußzeilennavigation'
