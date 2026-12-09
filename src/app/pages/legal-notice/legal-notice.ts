@@ -3,6 +3,7 @@ import { RouterLink } from '@angular/router';
 import { Header } from '../../components/header/header';
 import { Footer } from '../../components/footer/footer';
 import { Language } from '../../services/language';
+import { PERSONAL_DATA } from '../../data/personal.data';
 
 @Component({
     selector: 'app-legal-notice',
@@ -25,8 +26,8 @@ export class LegalNotice {
 
     /* Personal Information */
 
-    name = '';
-    street = '';
-    city = '';
-    email = 'deine@email.de';
+    name = `${PERSONAL_DATA.firstName} ${PERSONAL_DATA.lastName}`.trim();
+    street = PERSONAL_DATA.street;
+    city = `${PERSONAL_DATA.postalCode} ${PERSONAL_DATA.city}`.trim();
+    email = PERSONAL_DATA.email;
 }

@@ -42,8 +42,12 @@
             <p>
                 {{ translations().legalCommon.email }}:
 
-                <a [href]="'mailto:' + email">
+                <a
+                    [attr.href]="email ? 'mailto:' + email : null"
+                    [attr.aria-disabled]="!email">
+
                     {{ email }}
+
                 </a>
             </p>
 
