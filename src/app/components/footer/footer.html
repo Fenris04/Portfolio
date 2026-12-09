@@ -11,7 +11,11 @@
                 href="#"
                 [attr.aria-label]="translations().footer.backToTop">
 
-                LOGO
+                @if (logo) {
+                    <img [src]="logo" alt="">
+                } @else {
+                    <span>LOGO</span>
+                }
 
             </a>
 
@@ -64,7 +68,9 @@
 
             </a>
 
-            <a [href]="'mailto:' + email">
+            <a
+                [attr.href]="email ? 'mailto:' + email : null"
+                [attr.aria-disabled]="!email">
 
                 {{ translations().footer.email }}
 

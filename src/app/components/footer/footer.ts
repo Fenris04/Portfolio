@@ -1,6 +1,7 @@
 import { Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { Language } from '../../services/language';
+import { PERSONAL_DATA } from '../../data/personal.data';
 
 @Component({
     selector: 'app-footer',
@@ -19,14 +20,19 @@ export class Footer {
 
     /* Personal Information */
 
-    name = 'Dein Name';
-    email = 'deine@email.de';
+    name = `${PERSONAL_DATA.firstName} ${PERSONAL_DATA.lastName}`;
+    email = PERSONAL_DATA.email;
+
+
+    /* Logo */
+
+    logo = PERSONAL_DATA.logo;
 
 
     /* Social Links */
 
-    githubUrl = '';
-    linkedinUrl = '';
+    githubUrl = PERSONAL_DATA.githubUrl;
+    linkedinUrl = PERSONAL_DATA.linkedinUrl;
 
 
     /* Copyright */
