@@ -30,4 +30,13 @@ export class SkillSet {
         { name: 'REST-API', icon: 'Rest-Api.svg' },
         { name: 'Scrum', icon: 'Scrum.svg' }
     ];
+
+
+    /* Learning Skills */
+
+    learningSkills = [
+        { name: 'Python', icon: 'python-original.svg' },
+        { name: 'Linux', icon: 'linux-original.svg' }
+    ];
+
 }

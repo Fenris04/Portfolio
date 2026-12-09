@@ -73,23 +73,17 @@
 
                     <div class="learning-skills">
 
-                        <div>
-                            <img
-                                class="react-icon"
-                                src="assets/icons/tech/React.svg"
-                                alt="">
+                        @for (skill of learningSkills; track skill.name) {
+                            <div>
 
-                            <span>React</span>
-                        </div>
+                                <img
+                                    [src]="'assets/icons/tech/' + skill.icon"
+                                    alt="">
 
-                        <div>
-                            <img
-                                class="vue-icon"
-                                src="assets/icons/tech/Vue-color.svg"
-                                alt="">
+                                <span>{{ skill.name }}</span>
 
-                            <span>Vue Js</span>
-                        </div>
+                            </div>
+                        }
 
                     </div>
 
