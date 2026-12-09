@@ -11,7 +11,7 @@ export const PROJECTS: Project[] = [
             'Firebase'
         ],
         translationKey: 'join',
-        image: '',
+        image: 'assets/images/projects/join.png',
         githubUrl: 'https://github.com/Fenris04/Join',
         liveUrl: ''
     },
@@ -24,7 +24,7 @@ export const PROJECTS: Project[] = [
             'CSS'
         ],
         translationKey: 'sharkie',
-        image: '',
+        image: 'assets/images/projects/sharkie.svg',
         githubUrl: 'https://github.com/Fenris04/Sharkie',
         liveUrl: ''
     },
@@ -38,7 +38,7 @@ export const PROJECTS: Project[] = [
             'REST-API'
         ],
         translationKey: 'pokedex',
-        image: '',
+        image: 'assets/images/projects/pokedex.png',
         githubUrl: 'https://github.com/Fenris04/Pokedex',
         liveUrl: ''
     }
