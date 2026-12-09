@@ -5,15 +5,14 @@ export const PROJECTS: Project[] = [
         id: 1,
         name: 'Join',
         technologies: [
-            'Angular',
-            'TypeScript',
             'HTML',
             'CSS',
+            'JavaScript',
             'Firebase'
         ],
         translationKey: 'join',
         image: '',
-        githubUrl: '',
+        githubUrl: 'https://github.com/Fenris04/Join',
         liveUrl: ''
     },
     {
@@ -26,7 +25,7 @@ export const PROJECTS: Project[] = [
         ],
         translationKey: 'sharkie',
         image: '',
-        githubUrl: '',
+        githubUrl: 'https://github.com/Fenris04/Sharkie',
         liveUrl: ''
     },
     {
@@ -40,7 +39,7 @@ export const PROJECTS: Project[] = [
         ],
         translationKey: 'pokedex',
         image: '',
-        githubUrl: '',
+        githubUrl: 'https://github.com/Fenris04/Pokedex',
         liveUrl: ''
     }
 ];
