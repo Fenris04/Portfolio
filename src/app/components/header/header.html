@@ -31,7 +31,13 @@
             routerLink="/"
             class="logo"
             [attr.aria-label]="currentLanguage() === 'EN' ? 'Home' : 'Startseite'">
-            <span>LOGO</span>
+
+            @if (logo) {
+                <img [src]="logo" alt="">
+            } @else {
+                <span>LOGO</span>
+            }
+
         </a>
 
 

@@ -1,6 +1,7 @@
 import { Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { Language } from '../../services/language';
+import { PERSONAL_DATA } from '../../data/personal.data';
 
 @Component({
     selector: 'app-header',
@@ -16,6 +17,11 @@ export class Header {
 
     currentLanguage = this.languageService.currentLanguage;
     translations = this.languageService.translations;
+
+
+    /* Logo */
+
+    logo = PERSONAL_DATA.logo;
 
 
     /* Mobile Menu */
