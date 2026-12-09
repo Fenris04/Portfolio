@@ -1,5 +1,6 @@
 import { Component, inject, computed } from '@angular/core';
 import { Language } from '../../services/language';
+import { PERSONAL_DATA } from '../../data/personal.data';
 
 @Component({
     selector: 'app-about-me',
@@ -18,7 +19,7 @@ export class AboutMe {
 
     /* Profile Image */
 
-    profileImage = '';
+    profileImage = PERSONAL_DATA.profileImage;
 
 
     /* About Items */
