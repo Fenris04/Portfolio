@@ -1,0 +1,11 @@
+RewriteEngine On
+
+# Exclude API requests
+RewriteRule ^api(/|$) - [L]
+
+# Preserve existing files and directories
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Angular routing
+RewriteRule ^ index.html [L]
