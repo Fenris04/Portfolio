@@ -127,8 +127,8 @@ export const EN = {
 
         privacyBefore: "I've read the",
         privacyLink: 'privacy policy',
-        privacyAfter: 'and agree to the processing of my data as outlined.',
-        privacyError: 'Please accept the privacy policy.',
+        privacyAfter: 'and acknowledge its contents.',
+        privacyError: 'Please confirm that you have read the privacy policy.',
 
         submitButton: 'Say Hello ;)',
         sending: 'Sending...',
@@ -187,7 +187,7 @@ export const EN = {
 
         hostingTitle: '3. Hosting',
 
-        hostingText: 'This website is hosted by netcup GmbH. The hosting provider supplies the technical infrastructure required to operate the website and processes personal data generated when the website is used.',
+        hostingText: 'This website is hosted by netcup GmbH. Netcup also provides the email mailbox used for contact inquiries. The provider supplies the technical infrastructure required to operate the website and facilitate email communication and processes personal data in this context. A data processing agreement pursuant to Article 28 GDPR has been concluded for the web hosting services.',
 
         hostingLegalBasis: 'The processing is based on Article 6(1)(f) GDPR. My legitimate interest is the secure, reliable and technically functional provision of this website.',
 
@@ -210,12 +210,12 @@ export const EN = {
 
         logsPurpose: 'The processing is necessary to provide the website, identify technical errors and ensure system security and stability. The legal basis is Article 6(1)(f) GDPR.',
 
-        logsRetention: 'The retention period of server log files depends on the web hosting configuration and technical security requirements. The specific retention period will be verified and added here before this website is published.',
+        logsRetention: 'The server log files of this website are rotated daily. A maximum of 14 rotated log files is retained. Older log files are automatically deleted.',
 
 
         contactFormTitle: '5. Contact Form and Email Communication',
 
-        contactFormText: 'When you contact me through the contact form or by email, I process the information you provide. When using the contact form, this includes your name, email address and message. The information is forwarded to me by email using a server-side PHP script and is used to respond to your inquiry.',
+        contactFormText: 'When you contact me through the contact form or by email, I process the information you provide. When using the contact form, this includes your name, email address and message. The information is forwarded by email to my mailbox hosted by netcup GmbH using a server-side PHP script and is used to respond to your inquiry. Messages sent directly by email are also processed through this mailbox.',
 
         contactFormLegalBasis: 'The processing is based on my legitimate interest in responding to inquiries pursuant to Article 6(1)(f) GDPR. Where an inquiry relates to pre-contractual measures or the performance of a contract, processing is based on Article 6(1)(b) GDPR.',
 
@@ -245,7 +245,7 @@ export const EN = {
 
         encryptionTitle: '9. SSL and TLS Encryption',
 
-        encryptionText: 'An encrypted HTTPS connection is planned for the publication of this website. This is intended to protect data transmitted between your browser and the web server against unauthorized access.',
+        encryptionText: 'This website uses an encrypted HTTPS connection. This protects data transmitted between your browser and the web server against unauthorized access during transmission.',
 
 
         rightsTitle: '10. Your Rights',
@@ -261,12 +261,12 @@ export const EN = {
             'Right to object under Article 21 GDPR'
         ],
 
-        withdrawalText: 'Where processing is based on your consent, you may withdraw that consent at any time with effect for the future pursuant to Article 7(3) GDPR. The withdrawal does not affect the lawfulness of processing carried out before  the withdrawal.',
+        withdrawalText: 'Where processing is based on your consent, you may withdraw that consent at any time with effect for the future pursuant to Article 7(3) GDPR. The withdrawal does not affect the lawfulness of processing carried out before the withdrawal.',
 
 
         objectionTitle: '11. Right to Object',
 
-        objectionText: 'Under Article 21 GDPR, you have the right to object at any time, on grounds relating to your particular situation, to the processing of your personal data based on Article 6(1)(f) GDPR. Processing will cease unless  compelling legitimate grounds for continued processing override your interests, rights and freedoms, or processing is necessary for the establishment, exercise or defence of legal claims.',
+        objectionText: 'Under Article 21 GDPR, you have the right to object at any time, on grounds relating to your particular situation, to the processing of your personal data based on Article 6(1)(f) GDPR. Processing will cease unless compelling legitimate grounds for continued processing override your interests, rights and freedoms, or processing is necessary for the establishment, exercise or defence of legal claims.',
 
 
         complaintTitle: '12. Right to Lodge a Complaint',
