@@ -4,7 +4,7 @@ export const PERSONAL_DATA = {
 
     firstName: 'Marc',
     lastName: 'Mähling',
-    email: 'marc.maehling@gmail.com',
+    email: 'kontakt@marc-maehling.de',
 
 
     /* Address */
