@@ -1,17 +1,12 @@
 <?php
 
-// CORS headers (for Angular / frontend apps)
+// CORS headers
 header("Access-Control-Allow-Origin: *");
 header("Access-Control-Allow-Methods: POST, OPTIONS");
 header("Access-Control-Allow-Headers: Content-Type");
 header("Content-Type: application/json; charset=utf-8");
 
-// ------------------------------------------------------------
-// WICHTIG:
-// Deine eigene Adresse in Zeile 15 setzen!
-// ------------------------------------------------------------
-
-// >>> DEINE EMAIL HIER EINTRAGEN <<<
+// Recipient email address
 $siteEmail = "kontakt@marc-maehling.de";
 
 switch ($_SERVER['REQUEST_METHOD']) {
@@ -26,8 +21,8 @@ switch ($_SERVER['REQUEST_METHOD']) {
         $json = file_get_contents('php://input');
         $params = json_decode($json);
 
-        // Saubere JSON-Fehlerprüfung
-        if (json_last_error() !== JSON_ERROR_NONE) {
+        // Validate JSON
+        if (json_last_error() !== JSON_ERROR_NONE || !is_object($params)) {
             http_response_code(400);
             echo json_encode(['success' => false, 'error' => 'Invalid JSON']);
             exit;
@@ -37,8 +32,25 @@ switch ($_SERVER['REQUEST_METHOD']) {
         $name = $params->name ?? '';
         $userMessage = $params->message ?? '';
 
-        // Basic validation
-        if (!filter_var($email, FILTER_VALIDATE_EMAIL) || empty($name) || empty($userMessage)) {
+        // Validate input types
+        if (!is_string($email) || !is_string($name) || !is_string($userMessage)) {
+            http_response_code(400);
+            echo json_encode(['success' => false, 'error' => 'Invalid input data']);
+            exit;
+        }
+
+        // Trim input
+        $email = trim($email);
+        $name = preg_replace('/^\s+|\s+$/u', '', $name);
+        $userMessage = preg_replace('/^\s+|\s+$/u', '', $userMessage);
+
+        // Validate input
+        if (
+            !filter_var($email, FILTER_VALIDATE_EMAIL) ||
+            !preg_match('/\.[a-zA-Z]{2,}$/D', $email) ||
+            preg_match_all('/./us', $name) < 3 ||
+            $userMessage === ''
+        ) {
             http_response_code(400);
             echo json_encode(['success' => false, 'error' => 'Invalid input data']);
             exit;
@@ -49,8 +61,8 @@ switch ($_SERVER['REQUEST_METHOD']) {
         $safeEmail = htmlspecialchars($email, ENT_QUOTES, 'UTF-8');
         $safeMessage = nl2br(htmlspecialchars($userMessage, ENT_QUOTES, 'UTF-8'));
 
-        // Empfängeradresse (nutzt die oben definierte Mail)
-        $recipient = $siteEmail; 
+        // Mail recipient
+        $recipient = $siteEmail;
         $subject = 'Website Contact Form';
 
         $mailBody = "
@@ -64,9 +76,9 @@ switch ($_SERVER['REQUEST_METHOD']) {
         $headers = [];
         $headers[] = 'MIME-Version: 1.0';
         $headers[] = 'Content-type: text/html; charset=utf-8';
-        $headers[] = 'From: Website Kontakt <' . $siteEmail . '>'; 
+        $headers[] = 'From: Website Kontakt <' . $siteEmail . '>';
         $headers[] = 'Reply-To: ' . $email;
-        $headers[] = 'Return-Path: ' . $siteEmail; 
+        $headers[] = 'Return-Path: ' . $siteEmail;
 
         // Send mail
         $success = mail(
@@ -74,7 +86,7 @@ switch ($_SERVER['REQUEST_METHOD']) {
             $subject,
             $mailBody,
             implode("\r\n", $headers),
-            '-f ' . $siteEmail 
+            '-f ' . $siteEmail
         );
 
         if ($success) {

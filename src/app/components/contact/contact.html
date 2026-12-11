@@ -53,6 +53,7 @@
                     [placeholder]="translations().contact.namePlaceholder"
                     autocomplete="name"
                     required
+                    (blur)="validateField('name')"
                     [class.invalid]="isInvalid('name')"
                     [attr.aria-invalid]="isInvalid('name')"
                     aria-describedby="name-error">
@@ -60,7 +61,7 @@
                 <span id="name-error" class="error-message">
 
                     @if (isInvalid('name')) {
-                        {{ translations().contact.nameError }}
+                        {{ getNameError() }}
                     }
 
                 </span>
@@ -83,6 +84,7 @@
                     [placeholder]="translations().contact.emailPlaceholder"
                     autocomplete="email"
                     required
+                    (blur)="validateField('email')"
                     [class.invalid]="isInvalid('email')"
                     [attr.aria-invalid]="isInvalid('email')"
                     aria-describedby="email-error">
@@ -112,6 +114,7 @@
                     [placeholder]="translations().contact.messagePlaceholder"
                     rows="3"
                     required
+                    (blur)="validateField('message')"
                     [class.invalid]="isInvalid('message')"
                     [attr.aria-invalid]="isInvalid('message')"
                     aria-describedby="message-error">

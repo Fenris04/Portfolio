@@ -1,13 +1,17 @@
 import { Component, inject } from '@angular/core';
 import {
+    AbstractControl,
     FormControl,
     FormGroup,
     ReactiveFormsModule,
+    ValidationErrors,
     Validators
 } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 import { HttpClient } from '@angular/common/http';
 import { Language } from '../../services/language';
+
+type ContactField = 'name' | 'email' | 'message';
 
 @Component({
     selector: 'app-contact',
@@ -36,21 +40,30 @@ export class Contact {
     submitError = false;
 
 
+    /* Field Errors */
+
+    fieldErrors: Record<ContactField, ValidationErrors | null> = {
+        name: null,
+        email: null,
+        message: null
+    };
+
+
     /* Contact Form */
 
     contactForm = new FormGroup({
         name: new FormControl('', {
             nonNullable: true,
             validators: [
-                Validators.required,
-                Validators.pattern(/\S/)
+                this.validateName
             ]
         }),
         email: new FormControl('', {
             nonNullable: true,
             validators: [
                 Validators.required,
-                Validators.email
+                Validators.email,
+                Validators.pattern(/^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/)
             ]
         }),
         message: new FormControl('', {
@@ -67,25 +80,70 @@ export class Contact {
     });
 
 
+    /* Validate Name */
+
+    private validateName(
+        control: AbstractControl
+    ): ValidationErrors | null {
+        const name = control.value.trim();
+
+        if (!name) {
+            return { required: true };
+        }
+
+        if (Array.from(name).length < 3) {
+            return { minlength: true };
+        }
+
+        return null;
+    }
+
+
+    /* Validate Field On Blur */
+
+    validateField(field: ContactField): void {
+        this.fieldErrors[field] =
+            this.contactForm.controls[field].errors;
+    }
+
+
     /* Check Field Validation */
 
-    isInvalid(field: 'name' | 'email' | 'message'): boolean {
-        const control = this.contactForm.controls[field];
+    isInvalid(field: ContactField): boolean {
+        return this.fieldErrors[field] !== null;
+    }
 
-        return control.invalid && control.touched;
+
+    /* Get Name Error */
+
+    getNameError(): string {
+        if (this.fieldErrors.name?.['required']) {
+            return this.translations().contact.nameError;
+        }
+
+        return this.translations().contact.nameLengthError;
     }
 
 
     /* Get Email Error */
 
     getEmailError(): string {
-        const email = this.contactForm.controls.email;
-
-        if (email.hasError('required')) {
+        if (this.fieldErrors.email?.['required']) {
             return this.translations().contact.emailRequired;
         }
 
         return this.translations().contact.emailInvalid;
+    }
+
+
+    /* Reset Field Errors */
+
+    resetFieldErrors(): void {
+        this.fieldErrors = {
+            name: null,
+            email: null,
+            message: null
+        };
     }
 
 
@@ -117,6 +175,7 @@ export class Contact {
                 if (response.success) {
                     this.submitted = true;
                     this.contactForm.reset();
+                    this.resetFieldErrors();
                 } else {
                     this.submitError = true;
                 }

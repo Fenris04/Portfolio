@@ -115,6 +115,7 @@ export const DE = {
         nameLabel: 'Wie heißt du?',
         namePlaceholder: 'Hier steht dein Name',
         nameError: 'Ups! Dein Name fehlt noch.',
+        nameLengthError: 'Dein Name muss mindestens 3 Zeichen enthalten.',
 
         emailLabel: 'Wie lautet deine E-Mail-Adresse?',
         emailPlaceholder: 'deine@email.de',
