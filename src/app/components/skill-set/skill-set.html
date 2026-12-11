@@ -1,98 +1,74 @@
 <section id="skills" class="skill-set">
+  <div class="content-wrapper skill-content">
+    <!-- Skill Card -->
 
-    <div class="content-wrapper skill-content">
+    <div class="skill-wrapper">
+      <span class="section-label">
+        {{ translations().skillSet.sectionLabel }}
+      </span>
 
-        <!-- Skill Card -->
+      <div class="skill-card">
+        <h2>{{ translations().skillSet.title }}</h2>
 
-        <div class="skill-wrapper">
+        <p>
+          {{ translations().skillSet.introduction }}
+        </p>
 
-            <span class="section-label">
-                {{ translations().skillSet.sectionLabel }}
-            </span>
+        <div class="additional-skills">
+          <h3>
+            {{ translations().skillSet.additionalTitle }}
+            <span>{{ translations().skillSet.additionalHighlight }}</span>
+          </h3>
 
-            <div class="skill-card">
-
-                <h2>{{ translations().skillSet.title }}</h2>
-
-                <p>
-                    {{ translations().skillSet.introduction }}
-                </p>
-
-                <div class="additional-skills">
-
-                    <h3>
-                        {{ translations().skillSet.additionalTitle }}
-                        <span>{{ translations().skillSet.additionalHighlight }}</span>
-                    </h3>
-
-                    <p>
-                        {{ translations().skillSet.additionalText }}
-                    </p>
-
-                </div>
-
-                <a href="#contact" class="contact-button">
-                    <span>{{ translations().skillSet.contactButton }}</span>
-                </a>
-
-            </div>
-
+          <p>
+            {{ translations().skillSet.additionalText }}
+          </p>
         </div>
 
-
-        <!-- Skill Icons -->
-
-        <div class="skill-grid">
-
-            @for (skill of skills; track skill.name) {
-                <div class="skill-item">
-
-                    <img
-                        [src]="'assets/icons/tech/' + skill.icon"
-                        alt="">
-
-                    <span>{{ skill.name }}</span>
-
-                </div>
-            }
-
-
-            <!-- Growth Mindset -->
-
-            <div class="skill-item growth-mindset" tabindex="0">
-
-                <img
-                    src="assets/icons/tech/GrowthMindset.svg"
-                    alt="">
-
-                <span>{{ translations().skillSet.growthMindset }}</span>
-
-                <div class="growth-tooltip">
-
-                    <p>{{ translations().skillSet.growthTooltip }}</p>
-
-                    <div class="learning-skills">
-
-                        @for (skill of learningSkills; track skill.name) {
-                            <div>
-
-                                <img
-                                    [src]="'assets/icons/tech/' + skill.icon"
-                                    alt="">
-
-                                <span>{{ skill.name }}</span>
-
-                            </div>
-                        }
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
+        <a href="#contact" class="contact-button">
+          <span>{{ translations().skillSet.contactButton }}</span>
+        </a>
+      </div>
     </div>
 
+    <!-- Skill Icons -->
+
+    <div class="skill-grid">
+      @for (skill of skills; track skill.name) {
+        <div class="skill-item">
+          <img [src]="'assets/icons/tech/' + skill.icon" alt="" />
+
+          @if (skill.name === 'JavaScript') {
+            <span>Java<wbr />Script</span>
+          } @else if (skill.name === 'TypeScript') {
+            <span>Type<wbr />Script</span>
+          } @else {
+            <span>{{ skill.name }}</span>
+          }
+        </div>
+      }
+
+      <!-- Growth Mindset -->
+
+      <div class="skill-item growth-mindset" tabindex="0">
+        <img src="assets/icons/tech/GrowthMindset.svg" alt="" />
+
+        <span>{{ translations().skillSet.growthMindset }}</span>
+
+        <div class="growth-tooltip">
+          <p>{{ translations().skillSet.growthTooltip }}</p>
+
+          <div class="learning-skills">
+            @for (skill of learningSkills; track skill.name) {
+              <div>
+                <img [src]="'assets/icons/tech/' + skill.icon" alt="" />
+
+                <span>{{ skill.name }}</span>
+              </div>
+            }
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
