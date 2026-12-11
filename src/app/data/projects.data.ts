@@ -13,7 +13,7 @@ export const PROJECTS: Project[] = [
         translationKey: 'join',
         image: 'assets/images/projects/join.png',
         githubUrl: 'https://github.com/Fenris04/Join',
-        liveUrl: ''
+        liveUrl: 'https://join.marc-maehling.de'
     },
     {
         id: 2,
@@ -26,7 +26,7 @@ export const PROJECTS: Project[] = [
         translationKey: 'sharkie',
         image: 'assets/images/projects/sharkie.svg',
         githubUrl: 'https://github.com/Fenris04/Sharkie',
-        liveUrl: ''
+        liveUrl: 'https://sharkie.marc-maehling.de'
     },
     {
         id: 3,
@@ -40,6 +40,6 @@ export const PROJECTS: Project[] = [
         translationKey: 'pokedex',
         image: 'assets/images/projects/pokedex.png',
         githubUrl: 'https://github.com/Fenris04/Pokedex',
-        liveUrl: ''
+        liveUrl: 'https://pokedex.marc-maehling.de'
     }
 ];
